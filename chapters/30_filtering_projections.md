@@ -92,7 +92,7 @@ Applying the one-sided filtering formula {eq}`eq-144` gives
 h^f(z)=\left[\frac{f(z)f(z^{-1})g_{yx}(z)}{c(z^{-1})}\right]_+\frac{1}{c(z)}.
 ```
 
-Comparison of {eq}`eq-143` and {eq}`eq-149` shows that filtering both series by a common filter leaves unaltered the two-sided infinite projection of $y$ on $x$. Comparison of {eq}`eq-144` and {eq}`eq-150` shows that in general, filtering $y$ and $x$ with a common filter alters the projection of $y$ on the one-sided infinite past of $x$. However, there is an important special case in which the one-sided projection is unaltered by filtering both $y$ and $x$. This special case occurs when the one-sided projection equals the two-sided projection, which we know to be unaltered by filtering. Sims's theorem establishes that this case obtains when the $y$ process fails to Granger cause $x$. We thus have established the following proposition:
+Comparison of {eq}`eq-143` and {eq}`eq-149` shows that filtering both series by a common filter leaves unaltered the two-sided infinite projection of $y$ on $x$. Comparison of {eq}`eq-144` and {eq}`eq-150` shows that in general, filtering $y$ and $x$ with a common filter alters the projection of $y$ on the one-sided infinite past of $x$. However, there is an important special case in which the one-sided projection is unaltered by filtering both $y$ and $x$. This special case occurs when the one-sided projection equals the two-sided projection, which we know to be unaltered by filtering. {prf:ref}`Sims's theorem <thm-sims-granger>` establishes that this case obtains when the $y$ process fails to Granger cause $x$. We thus have established the following proposition:
 
 If $y$ fails to Granger cause $x$, filtering fails to alter the projection of $y$ on $x$.
 

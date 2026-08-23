@@ -1,6 +1,6 @@
 # Linear Least Squares Prediction[^fn-pred-1]
 
-It is common in economics to assume that $x_t$ is purely (linearly) indeterministic, which means that $\eta_t = 0$ for all $t$ or else that $\eta_t$ has been removed.[^fn-pred-2] Wold's theorem says that *any* indeterministic covariance stationary stochastic process $x_t$ has *the moving average representation*
+It is common in economics to assume that $x_t$ is purely (linearly) indeterministic, which means that $\eta_t = 0$ for all $t$ or else that $\eta_t$ has been removed.[^fn-pred-2] {prf:ref}`Wold's theorem <thm-wold>` says that *any* indeterministic covariance stationary stochastic process $x_t$ has *the moving average representation*
 
 $$
 x_t = \sum_{j=0}^\infty d_j \epsilon_{t-j}

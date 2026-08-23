@@ -32,7 +32,7 @@ $$
 P_t\begin{bmatrix}x_{t+j}\\y_{t+j}\end{bmatrix}=\left(\frac{C(L)}{L^j}\right)_+A(L)\begin{bmatrix}x_t\\y_t\end{bmatrix}
 $$
 
-These results extend in a natural way to $n$-dimensional stochastic processes. In particular, the $n$-variate version of Wold's theorem implies that if $\{y_t\}$ is an $n$-dimensional, jointly covariance stationary, strictly indeterministic stochastic process with mean zero, it has a moving average representation
+These results extend in a natural way to $n$-dimensional stochastic processes. In particular, the $n$-variate version of {prf:ref}`Wold's theorem <thm-wold>` implies that if $\{y_t\}$ is an $n$-dimensional, jointly covariance stationary, strictly indeterministic stochastic process with mean zero, it has a moving average representation
 
 ```{math}
 :label: eq-138

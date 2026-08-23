@@ -136,7 +136,7 @@ $j\ge1$, $u_{t-j}$ is orthogonal to $x_t$, so past backward-innovations cannot
 build $x_t$; the 1987 printing had $u_{t-j}$, which is corrected here.)
 ```
 
-**A.** Apply Wold's theorem (chapter §13) to the **time-reversed** process
+**A.** Apply {prf:ref}`Wold's theorem <thm-wold>` to the **time-reversed** process
 $\check{x}_t := x_{-t}$. It is covariance stationary with the same covariogram
 ($c(\tau)=c(-\tau)$), so Wold gives
 

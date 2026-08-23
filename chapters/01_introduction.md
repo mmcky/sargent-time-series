@@ -29,7 +29,7 @@ frame it — the 1987 chapter supplies well under half of the book.
 
 So read what follows as material **in the spirit of** Chapter XI, and **applying its methods** to a
 wider range of problems than that chapter could take up. The organizing ideas are the ones Chapter XI
-was built on — covariance stationarity, the spectrum, Wold's theorem, Wiener–Kolmogorov prediction,
+was built on — covariance stationarity, the spectrum, {prf:ref}`Wold's theorem <thm-wold>`, Wiener–Kolmogorov prediction,
 and the one-sided projection — and the added sections are there because those ideas kept paying off.
 
 ```{admonition} A note on the numbering

@@ -1,6 +1,6 @@
 # Sims's Formula Again
 
-The preceding section derived Sims's formula for the discrete time approximation to a continuous time distributed lag. This section presents a self-contained, purely time-domain derivation of the same formula. The derivation avoids the frequency domain calculations that Sims used. This might be useful for  economists who prefer  calculations in the time domain to ones in the frequency domain. An ancillary  benefit of the time domain derivation is that it makes apparent the interpretation of Sims's formula as a version of Theil's specification error theorem.
+The preceding section derived Sims's formula for the discrete time approximation to a continuous time distributed lag. This section presents a self-contained, purely time-domain derivation of the same formula. The derivation avoids the frequency domain calculations that Sims used. This might be useful for  economists who prefer  calculations in the time domain to ones in the frequency domain. An ancillary  benefit of the time domain derivation is that it makes apparent the interpretation of Sims's formula as a version of {prf:ref}`Theil's specification error theorem <thm-theil>`.
 
 ## The distributed lag model
 

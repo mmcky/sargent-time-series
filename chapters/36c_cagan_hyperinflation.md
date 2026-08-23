@@ -106,7 +106,7 @@ bivariate Wold representation
 
 with jointly fundamental white noises $(\varepsilon_t-\eta_t,\,v_t)$. The **lower-triangular** structure
 — $\Delta x$ loads only on the first shock, $\Delta\mu$ on both — is exactly the condition of
-{doc}`Sims's theorem <27_granger_causality>`: $\Delta x$ is *econometrically exogenous* with respect to
+{prf:ref}`Sims's theorem <thm-sims-granger>`: $\Delta x$ is *econometrically exogenous* with respect to
 $\Delta\mu$, so **inflation Granger-causes money creation but not conversely**. This is the same
 one-sidedness that organizes Sims's {doc}`money–income test <28_sims_money_income>`, here running from
 prices to money rather than money to income.

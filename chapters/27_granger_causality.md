@@ -189,7 +189,7 @@ which involves only nonnegative powers of $z$. Therefore $x$ fails to Granger ca
 
 To gain additional perspective on {prf:ref}`thm-sims-granger`, we now undertake to indicate the proof that Sims gave. We do this not only because the theorem is very important, but because his proof provides useful practice in projection arguments and useful insights into the nature of bivariate Wold representations.
 
-Let $\begin{bmatrix} x_t \\ y_t \end{bmatrix}$ be a bivariate, jointly covariance stationary stochastic process. Suppose that $\begin{bmatrix} x_t \\ y_t \end{bmatrix}$ is a strictly linearly indeterministic process with mean zero. Under these conditions, the bivariate version of Wold's theorem states that there exists a moving average representation of the $(x_t, y_t)$ process
+Let $\begin{bmatrix} x_t \\ y_t \end{bmatrix}$ be a bivariate, jointly covariance stationary stochastic process. Suppose that $\begin{bmatrix} x_t \\ y_t \end{bmatrix}$ is a strictly linearly indeterministic process with mean zero. Under these conditions, the bivariate version of {prf:ref}`Wold's theorem <thm-wold>` states that there exists a moving average representation of the $(x_t, y_t)$ process
 
 $$
 \begin{bmatrix} x_t \\ y_t \end{bmatrix} =
