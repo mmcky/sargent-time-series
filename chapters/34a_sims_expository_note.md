@@ -194,13 +194,21 @@ Equation {eq}`eq-note-14` is Sims's formula. It states that $B(\tau)$ is formed 
 
 ## Relation to Theil's specification theorem
 
-Let the least squares projection of a random variable $z$ on a $1 \times k$ vector of random variables $Z$ be $Z\alpha$ where $\alpha$ is the $k \times 1$ vector of regression coefficients. Partition $Z$ as $Z = (Z_1 \ Z_2)$ where $Z_1$ is $(1 \times k_1)$ and $Z_2$ is $(1 \times k_2)$ with $k_1 + k_2 = k$. Theil's specification theorem states that the projection of $z$ on $Z_1$ is $Z_1 \xi$ where $\xi$ is $(k_1 \times 1)$ and
+Let the least squares projection of a random variable $z$ on a $1 \times k$ vector of random variables $Z$ be $Z\alpha$ where $\alpha$ is the $k \times 1$ vector of regression coefficients. Partition $Z$ as $Z = (Z_1 \ Z_2)$ where $Z_1$ is $(1 \times k_1)$ and $Z_2$ is $(1 \times k_2)$ with $k_1 + k_2 = k$.
+
+```{prf:theorem} Theil's specification theorem
+:label: thm-theil
+
+The projection of $z$ on $Z_1$ is $Z_1 \xi$ where $\xi$ is $(k_1 \times 1)$ and
 
 $$
 \underset{k_1 \times 1}{\xi} = \underset{k_1 \times k}{\Gamma}\ \underset{k \times 1}{\alpha}
 $$
 
-where the projection of the $i$-th element of $Z$ on $Z_1$ is $\sum_{j=1}^{k_1} \Gamma_{ji} Z_j$; $\Gamma_{ji}$ is the partial regression coefficient of the $i$-th dependent variable on the $j$-th $Z$. The preceding equation can be written
+where the projection of the $i$-th element of $Z$ on $Z_1$ is $\sum_{j=1}^{k_1} \Gamma_{ji} Z_j$; $\Gamma_{ji}$ is the partial regression coefficient of the $i$-th dependent variable on the $j$-th $Z$.
+```
+
+The preceding equation can be written
 
 ```{math}
 :label: eq-note-16

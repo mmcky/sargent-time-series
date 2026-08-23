@@ -45,7 +45,8 @@ where $\epsilon_t$ is a least squares residual that obeys the orthogonality cond
 
 We can now state an important decomposition theorem due to Wold.[^fn-rep-4]
 
-**Theorem**
+```{prf:theorem} Wold's decomposition
+:label: thm-wold
 
 Let $\{ x_t \}$ be any covariance stationary stochastic process with $E x_t = 0$. Then it can be written as
 
@@ -54,9 +55,9 @@ x_t = \sum_{j=0}^{\infty} d_j \epsilon_{t-j} + \eta_t
 $$
 
 where $d_0$ = 1 and where $\sum_{j=0}^{\infty} d_j^2 < \infty$, $E\epsilon_t^2 = \sigma^2 \geq 0$, $E\epsilon_t \epsilon_s = 0$ for $t \neq s$ (so that $\{ \epsilon \}$ and $\{ \eta_t \}$ are processes that are orthogonal at all lags); and $\{\eta_t\}$ is a process that can be predicted arbitrarily well by a linear function of only past values of $x_t$, i.e., $\eta_t$ is linearly deterministic. Furthermore, $\epsilon_t = x_t - P[x_t | x_{t-1}, x_{t-2}, \ldots].$
+```
 
-**Proof**
-
+```{prf:proof}
 We let $\epsilon_t$ be the same $\epsilon_t$ as appears in {eq}`eq-58`, so that
 
 $$
@@ -142,7 +143,8 @@ $$
 \etat - P[\etat | x_{t-k}, \ldots] = (\xt - P[x_t | x_{t-k}, \ldots]) - \sum_{j=0}^{k - 1} d_j \epsilon_{t-j} = 0
 $$
 
-since $\sum_{j=0}^{k-1} d_j \epsilon_{t-j}$ is the $k$-step-ahead prediction error in predicting $x_t$, from its own past. Thus, we have proved that $\eta_t$ is (linearly) deterministic in the sense that it can be predicted arbitrarily well (in the mean squared error sense) arbitrarily far into the future from past $x$'s only. This completes the proof of Wold's theorem.
+since $\sum_{j=0}^{k-1} d_j \epsilon_{t-j}$ is the $k$-step-ahead prediction error in predicting $x_t$, from its own past. Thus, we have proved that $\eta_t$ is (linearly) deterministic in the sense that it can be predicted arbitrarily well (in the mean squared error sense) arbitrarily far into the future from past $x$'s only.
+```
 
 The $\eta_t$ process is termed the (linearly) deterministic part of $x$, while $\sum_{j=0}^{\infty} d_j \epsilon_{t-j}$ is termed the (linearly) indeterministic part. The reason for the adverb *linearly* is that the decomposition has been obtained by using linear projections.
 
@@ -308,7 +310,10 @@ def whittle_factor(s):
 This is a direct transcription of Whittle's recipe (and of the MATLAB routine `factor.m` on
 which it is modeled): `log`, then `ifft`, then `fft`, `exp`, and `ifft` once more.
 
-**Example 1: it selects the fundamental factor.** Take the *non-invertible* first-order
+```{prf:example} Whittle's method selects the fundamental factor
+:label: ex-whittle-fundamental
+
+Take the *non-invertible* first-order
 moving average whose spectral density is
 $g(e^{-i\omega}) = \bigl|1 + 2e^{-i\omega}\bigr|^2 = 5 + 4\cos\omega$. Because
 $\bigl|1 + 2e^{-i\omega}\bigr|^2 = 4\,\bigl|1 + \tfrac12 e^{-i\omega}\bigr|^2$, this is the same
@@ -317,13 +322,20 @@ the factorization worked by hand in {doc}`17_wold_ma`. Given only $g$, `whittle_
 returns $d = (1,\ 0.5,\ 0,\ 0,\dots)$ and $\sigma^2 = 4$: it recovers the fundamental factor,
 whose zero lies outside the unit circle, and silently discards the equivalent
 non-invertible representation.
+```
 
-**Example 2: a process with an infinite kernel.** For the second-order autoregression
+```{prf:example} A process with an infinite kernel
+:label: ex-whittle-infinite
+
+For the second-order autoregression
 $x_t = 0.6\,x_{t-1} - 0.5\,x_{t-2} + \epsilon_t$ with $\sigma^2 = 2.5$, whose roots are
 complex, the spectral density has a peak away from the origin and the Wold kernel is an
 infinite, damped sinusoid. From the spectrum alone the method recovers $\sigma^2 = 2.5$ and a
 kernel $d = (1,\ 0.6,\ -0.14,\ -0.384,\dots)$ that reproduces the autoregression's impulse
-response to machine precision. Both examples are shown in the figure below.
+response to machine precision.
+```
+
+{prf:ref}`ex-whittle-fundamental` and {prf:ref}`ex-whittle-infinite` are shown in the figure below.
 
 ```{figure} ../figures/ch13_whittle_factor.png
 :name: fig-whittle

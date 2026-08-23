@@ -147,8 +147,9 @@ where the terms — the multiple **Wiener–Itô integrals** — are pairwise or
 {eq}`eq-nl-hermite` is the rigorous nonlinear analogue of the Wold decomposition
 (Wold 1938):
 
-```{admonition} The nonlinear Wold theorem
-:class: tip
+```{prf:theorem} The nonlinear Wold theorem
+:label: thm-nonlinear-wold
+
 For an $L^2$ functional of a Gaussian i.i.d. input, {eq}`eq-nl-hermite` is the
 **unique orthogonal decomposition** of $x_t$ into homogeneous *chaoses* (the
 order-$k$ subspaces). The space $L^2$ of the input splits as an orthogonal direct

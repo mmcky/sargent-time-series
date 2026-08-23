@@ -129,8 +129,12 @@ characterization is that $C(z)$ solves
 
 for some $H$ satisfying
 
-> **Restriction R1.** $H(z)$ is an $(r\times q)$ matrix function, analytic on an open set
-> containing $\{z : |z| \le 1\}$, with $H(0) = 0$.
+```{prf:criterion} Restriction R1
+:label: asm-elre-r1
+
+$H(z)$ is an $(r\times q)$ matrix function, analytic on an open set containing
+$\{z : |z| \le 1\}$, with $H(0) = 0$.
+```
 
 This restatement (with $H(z^{-1}) = z^{-\ell}[D_1(z)+G(z^{-1})]$) is what the identification
 analysis of the next part exploits.
@@ -266,19 +270,34 @@ than $\Sigma_t$. This is the same non-uniqueness of moving-average representatio
 
 The question is how much the cross-equation restrictions narrow this class. Post-multiplying
 {eq}`eq-elre-H` by $U(z^{-1})'U(z)$ shows that a rotated $\tilde C(z) = C(z)U(z^{-1})'U(z)$
-still satisfies the model if and only if
+still satisfies the model if and only if $U$ satisfies
 
-> **Restriction R2.** $H(z)\,U(z)'\,U(z^{-1})$ is analytic on $\{z : |z| < 1\}$.
+```{prf:criterion} Restriction R2
+:label: asm-elre-r2
 
-This is **Lemma 1**: $C(z) = F(z)U(z)$ satisfies the model for some admissible $D(z)$ if and only
-if $U$ satisfies R2. A convenient sufficient condition is the stronger
+$H(z)\,U(z)'\,U(z^{-1})$ is analytic on $\{z : |z| < 1\}$.
+```
 
-> **Restriction R3.** $U(z)'\,U(z^{-1})$ is analytic on $\{z : |z| < 1\}$,
+```{prf:lemma}
+:label: lem-elre-1
 
-which holds automatically for constant orthogonal $U$ — so fundamental representations always
-satisfy the restrictions.
+$C(z) = F(z)U(z)$ satisfies the model for some admissible $D(z)$ if and only if $U$ satisfies
+{prf:ref}`asm-elre-r2`.
+```
 
-R2 is genuinely weaker than R3, so the restrictions do *not* force fundamentalness. One builds
+A convenient sufficient condition is the stronger
+
+```{prf:criterion} Restriction R3
+:label: asm-elre-r3
+
+$U(z)'\,U(z^{-1})$ is analytic on $\{z : |z| < 1\}$.
+```
+
+{prf:ref}`asm-elre-r3` holds automatically for constant orthogonal $U$, so fundamental
+representations always satisfy the restrictions.
+
+{prf:ref}`asm-elre-r2` is genuinely weaker than {prf:ref}`asm-elre-r3`, so the restrictions do
+*not* force fundamentalness. One builds
 counterexamples with **Blaschke factors**. For real $\lambda$ with $|\lambda|<1$, set
 
 ```{math}
@@ -288,7 +307,8 @@ counterexamples with **Blaschke factors**. For real $\lambda$ with $|\lambda|<1$
 
 and embed $\beta$ in an orthogonal matrix function $U_2(z)$ built from a spectral decomposition of
 $H(\lambda)'H(\lambda)$. Because $H(\lambda)$ has a zero column block wherever $U_2(z^{-1})$ has
-its pole, the singularity is removable: the resulting $U$ satisfies R2 but not R3, delivering a
+its pole, the singularity is removable: the resulting $U$ satisfies {prf:ref}`asm-elre-r2` but not
+{prf:ref}`asm-elre-r3`, delivering a
 non-fundamental, observationally equivalent solution. This is the same Blaschke factorization —
 flipping a zero from inside to outside the unit circle without changing the spectral density —
 that appears in {doc}`19_signal_extraction` and {doc}`36a_interpreting_vars`. A whole family of

@@ -7,11 +7,11 @@ loss of continuity.
 ```
 
 The following theorem provides the foundation for the $z$-transform, Fourier transform,
-and lag operator methods used repeatedly in these pages.
+and lag operator methods used repeatedly in these pages.[^fn-rf-1]
 
----
+````{prf:theorem} Riesz–Fischer
+:label: thm-riesz-fischer
 
-**Theorem (Riesz-Fischer).**[^fn-rf-1]
 Let $\{c_n\}_{n=-\infty}^{\infty}$ be a sequence of complex numbers for which
 $\sum_{n=-\infty}^{\infty} |c_n|^2 < \infty$.
 Then there exists a complex-valued function $f(\omega)$ defined for
@@ -46,8 +46,7 @@ $$
 \frac{1}{2\pi}\int_{-\pi}^{\pi} |f(\omega)|^2\, d\omega
 = \sum_{j=-\infty}^{\infty} |c_j|^2.
 $$
-
----
+````
 
 [^fn-rf-1]: For a proof, see Apostol (1974, Chapter 11).
 
@@ -142,11 +141,11 @@ performed.
 
 ## The $z$-Transform Corollary
 
-Making the change of variable $z = e^{-i\omega}$ in the Riesz-Fischer theorem yields:
+Making the change of variable $z = e^{-i\omega}$ in {prf:ref}`thm-riesz-fischer` yields:
 
----
+```{prf:corollary} The $z$-transform
+:label: cor-z-transform
 
-**Corollary.**
 Let $\{c_n\}_{n=-\infty}^{\infty}$ be a complex sequence with
 $\sum_{n=-\infty}^{\infty} |c_n|^2 < \infty$.
 Then there exists a complex-valued function $g(z)$ such that
@@ -170,8 +169,7 @@ The coefficients can be recovered by
 $$
 c_k = \frac{1}{2\pi i} \int_\Gamma g(z)\, z^{-k-1}\, dz.
 $$
-
----
+```
 
 ## Orthogonality of the Exponential Basis
 

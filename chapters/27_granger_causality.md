@@ -98,11 +98,14 @@ where $a(z) = \sigma_{\eta}^2 b(z) d(z)$. Here $a(z)$ is one-sided in nonnegativ
 
 We now prove the following important theorem that is due to Sims:
 
-## Theorem
+```{prf:theorem} Sims's theorem
+:label: thm-sims-granger
 
 $v(z) = 0$ if and only if $b(z)$ is one-sided in nonnegative powers of $z$.
+```
 
-*Proof:* First, we shall show that if $b(z)$ is one-sided in nonnegative powers of $z$, then $v(z) = 0$. We begin by noting that the solution of {eq}`eq-119` and {eq}`eq-120` for $(h(z), v(z))$ is unique. Consequently, it will suffice to show that if $b(z)$ is one-sided, then there exist $m(z)$ and $n(z)$, each one-sided in nonpositive powers of $z$, for which $v(z) = 0$ and {eq}`eq-119` and {eq}`eq-120` hold. Choose $m(z) = - d_0 \sigma_{\eta}^2 d(z^{-1})$ and $n(z) = - d_0 a(z^{-1})$. These are each one-sided in nonpositive powers of $z$, as required. Next, recall that if $b(z)$ is one-sided in nonnegative powers of $z$, then $g_{yx}(z) = a(z) d(z^{-1})$. Substituting these into {eq}`eq-119` and {eq}`eq-120` gives
+````{prf:proof}
+First, we shall show that if $b(z)$ is one-sided in nonnegative powers of $z$, then $v(z) = 0$. We begin by noting that the solution of {eq}`eq-119` and {eq}`eq-120` for $(h(z), v(z))$ is unique. Consequently, it will suffice to show that if $b(z)$ is one-sided, then there exist $m(z)$ and $n(z)$, each one-sided in nonpositive powers of $z$, for which $v(z) = 0$ and {eq}`eq-119` and {eq}`eq-120` hold. Choose $m(z) = - d_0 \sigma_{\eta}^2 d(z^{-1})$ and $n(z) = - d_0 a(z^{-1})$. These are each one-sided in nonpositive powers of $z$, as required. Next, recall that if $b(z)$ is one-sided in nonnegative powers of $z$, then $g_{yx}(z) = a(z) d(z^{-1})$. Substituting these into {eq}`eq-119` and {eq}`eq-120` gives
 
 ```{math}
 :label: eq-119p
@@ -156,10 +159,12 @@ n(z) = - d_0 g_{xy}(z)/d(z)
 ```
 
 Now, $n(z)$ is a polynomial in nonpositive powers of $z$. Therefore, for {eq}`eq-126` to hold, $g_{xy}(z)$ must be capable of being represented as $g_{xy}(z) = c(z^{-1})d(z)$, where $c(z^{-1})$ is one-sided in nonpositive powers of $z$. Then it follows that $g_{yx}(z) = c(z) d(z^{-1})$, and that the $z$-transform $b(z)$ of coefficients in the projection of $y$ on the $x_t$ process is given by $b(z) = c(z) d(z^{-1})/\sigma_{\eta}^2 d(z)d(z^{-1}) = c(z)/\sigma_{\eta}^2 d(z)$, which is one-sided in nonnegative powers of $z$. This completes the proof that if {eq}`eq-119` and {eq}`eq-120` are satisfied with $v(z) = 0$, then $b(z)$ is one-sided in nonnegative powers of $z$.
+````
 
-In words, Sims's theorem asserts that the projection of $y$ on the entire $x$ process equals the projection of $y$ on current and past $x$'s if and only if $y$ *fails* to Granger cause $x$ (i.e., $y$ fails to help predict $x$).
+In words, {prf:ref}`thm-sims-granger` asserts that the projection of $y$ on the entire $x$ process equals the projection of $y$ on current and past $x$'s if and only if $y$ *fails* to Granger cause $x$ (i.e., $y$ fails to help predict $x$).
 
-## Example
+```{prf:example} Granger causality read off a cross spectrum
+:label: ex-granger-crossspectrum
 
 Suppose that
 
@@ -180,8 +185,9 @@ $$
 $$
 
 which involves only nonnegative powers of $z$. Therefore $x$ fails to Granger cause $y$ (i.e., given lagged $y$'s, $x$ fails to help predict $y$).
+```
 
-To gain additional perspective on Sims's theorem, we now undertake to indicate the proof that Sims gave. We do this not only because the theorem is very important, but because his proof provides useful practice in projection arguments and useful insights into the nature of bivariate Wold representations.
+To gain additional perspective on {prf:ref}`thm-sims-granger`, we now undertake to indicate the proof that Sims gave. We do this not only because the theorem is very important, but because his proof provides useful practice in projection arguments and useful insights into the nature of bivariate Wold representations.
 
 Let $\begin{bmatrix} x_t \\ y_t \end{bmatrix}$ be a bivariate, jointly covariance stationary stochastic process. Suppose that $\begin{bmatrix} x_t \\ y_t \end{bmatrix}$ is a strictly linearly indeterministic process with mean zero. Under these conditions, the bivariate version of Wold's theorem states that there exists a moving average representation of the $(x_t, y_t)$ process
 
