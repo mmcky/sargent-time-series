@@ -389,8 +389,8 @@ bill-versus-long comparison above stands in for the cross-spectral half of his a
 
 ## Exercise
 
-```{admonition} Exercise: detecting a seasonal break
-:class: tip
+```{exercise} Detecting a seasonal break
+:label: ex-41-1
 
 Many seasonal patterns shift abruptly when an institution changes — a payment rule, a market
 convention, a policy regime. Complex demodulation should reveal such a break as a jump in the

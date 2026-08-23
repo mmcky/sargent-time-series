@@ -1876,9 +1876,13 @@ The presence of such cross-equation restrictions in models with foresight is the
 (sec-9-exercises)=
 ## Exercises
 
-**1.** Verify that the presence of both *lagged* employment and *future* values of $w_t$ and $a_t$ on the right-hand side of the employment decision rule {eq}`eq-9-55` (demand schedule) depends on having the adjustment cost parameter $d$ strictly positive. (Set $d = 0$ and rework the firm's optimum problem.)
+```{exercise}
+:label: ex-ch09-1
 
-```{admonition} Solution to Exercise 1
+Verify that the presence of both *lagged* employment and *future* values of $w_t$ and $a_t$ on the right-hand side of the employment decision rule {eq}`eq-9-55` (demand schedule) depends on having the adjustment cost parameter $d$ strictly positive. (Set $d = 0$ and rework the firm's optimum problem.)
+```
+
+```{solution} ex-ch09-1
 :class: dropdown
 
 Set $d=0$ in the present value {eq}`eq-9-49`. The adjustment-cost term $\frac{d}{2}(n_{t+j}-n_{t+j-1})^2$ vanishes, so nothing links employment across periods and the problem separates date by date:
@@ -1896,19 +1900,26 @@ $$
 which depends only on the *current* shock and wage — there is no lagged employment and no dependence on future $w$ or $a$. Both of those features of the decision rule {eq}`eq-9-55` are therefore artifacts of $d>0$. The limit confirms it: the stable root solves $\lambda_1 b + \lambda_1^{-1} = f_1/d + 1 + b$, so as $d\to 0$ the right side $\to\infty$, giving $\lambda_1 \approx d/f_1 \to 0$ and $\lambda_2 = 1/(b\lambda_1)\to\infty$. In {eq}`eq-9-55` the feedback coefficient $\lambda_1\to 0$ and the forward weights $\lambda_2^{-i}\to 0$ for $i\ge1$, leaving only $-(\lambda_1/d)(w_{t+j+1}-a_{t+j+1}-f_0)\to (f_0+a_{t+j+1}-w_{t+j+1})/f_1$ — the static rule again.
 ```
 
-**2.** Determine the effect of an increase in $d$ on the speed of adjustment parameters $\lambda_1$ and $\lambda_2$. Does a firm facing a small $d$ adjust its labor force more or less quickly in response to current conditions than a firm facing a larger value of $d$? (*Hint:* use Figure 4.)
+```{exercise}
+:label: ex-ch09-2
 
-```{admonition} Solution to Exercise 2
+Determine the effect of an increase in $d$ on the speed of adjustment parameters $\lambda_1$ and $\lambda_2$. Does a firm facing a small $d$ adjust its labor force more or less quickly in response to current conditions than a firm facing a larger value of $d$? (*Hint:* use Figure 4.)
+```
+
+```{solution} ex-ch09-2
 :class: dropdown
 
 The stable root satisfies $\lambda_1 b + \lambda_1^{-1} = f_1/d + (1+b) = -\phi$ (see {eq}`eq-9-53` and Figure 4). On the branch $0<\lambda_1<1/\sqrt b$ the function $\lambda b + \lambda^{-1}$ is *decreasing*, so a smaller value of $-\phi$ corresponds to a larger $\lambda_1$.
 
 Increasing $d$ lowers $f_1/d$, hence lowers $-\phi$ toward its floor $1+b$; by that monotonicity it *raises* $\lambda_1$ toward $1$ (and lowers $\lambda_2$ toward $1/b$). In the feedback rule $n_{t+j+1}=\lambda_1 n_{t+j}+\cdots$ the number $\lambda_1$ is the coefficient on lagged employment, so the speed of adjustment toward the target is $1-\lambda_1$.
 
-Therefore a firm facing a **larger** $d$ has $\lambda_1$ closer to $1$ and adjusts **more slowly**, while a firm facing a **small** $d$ has $\lambda_1$ near $0$ and adjusts **quickly** (in the limit $d\to0$, $\lambda_1\to0$ and it jumps straight to the frictionless target of Exercise 1). Larger adjustment costs make it optimal to spread employment changes over more periods.
+Therefore a firm facing a **larger** $d$ has $\lambda_1$ closer to $1$ and adjusts **more slowly**, while a firm facing a **small** $d$ has $\lambda_1$ near $0$ and adjusts **quickly** (in the limit $d\to0$, $\lambda_1\to0$ and it jumps straight to the frictionless target of {numref}`ex-ch09-1`). Larger adjustment costs make it optimal to spread employment changes over more periods.
 ```
 
-**3.** (*A Keynesian investment schedule*) A firm chooses a sequence of capital $\{k_{t+j}\}_{j=0}^{\infty}$ to maximize
+```{exercise}
+:label: ex-ch09-3
+
+(*A Keynesian investment schedule*) A firm chooses a sequence of capital $\{k_{t+j}\}_{j=0}^{\infty}$ to maximize
 
 $$
 v_t = \sum_{j=0}^{\infty} b^j \left\{ a_0 k_{t+j} - \frac{a_1}{2} k_{t+j}^2 - J_{t+j}(k_{t+j} - k_{t+j-1}) - \frac{d}{2}(k_{t+j} - k_{t+j-1})^2 \right\},
@@ -1925,8 +1936,9 @@ k_{t+j+1} = \lambda_1 k_{t+j} + c_0 + \frac{c_1}{1 - \lambda_2^{-1} L^{-1}} (b J
 $$
 
 where $0 < \lambda_1 < 1 < \lambda_2$, and $c_0$ and $c_1$ are constants. Find $c_0$ and $c_1$; show how to find $\lambda_1$ and $\lambda_2$; and prove that the $\lambda$'s obey the inequalities just stated.
+```
 
-```{admonition} Solution to Exercise 3
+```{solution} ex-ch09-3
 :class: dropdown
 
 **A.** $k_{t+j}$ enters the date-$(t+j)$ term directly and the date-$(t+j+1)$ adjustment terms through $k_{t+j+1}-k_{t+j}$. Differentiating $v_t$,
@@ -1953,7 +1965,10 @@ $$
 The constant $c_0$ places the rule's rest point at the frictionless target $\bar k=(a_0-(1-b)\bar J)/a_1$, where marginal product $a_0-a_1k$ equals the user cost of capital.
 ```
 
-**4.** (*Keynesian stabilization policy*) The reduced form for GNP ($Y$) is
+```{exercise}
+:label: ex-ch09-4
+
+(*Keynesian stabilization policy*) The reduced form for GNP ($Y$) is
 
 $$
 Y_t = \alpha + B S_t + c g_t, \qquad B > 0, \quad c > 0,
@@ -1970,8 +1985,9 @@ where $\{Y_t^*\}_{t=0}^{\infty}$ is a target sequence of GNPs that is of exponen
 &nbsp;&nbsp;&nbsp;&nbsp;**A.** Derive an optimal rule for setting $g_t$ under the assumption that $d = 0$.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**B.** Derive the optimal rule for setting $g_t$ under the assumption that $d > 0$.
+```
 
-```{admonition} Solution to Exercise 4
+```{solution} ex-ch09-4
 :class: dropdown
 
 Substitute the reduced form $Y_t=\alpha+BS_t+cg_t$ into the loss.
@@ -2003,7 +2019,10 @@ $$
 Government purchases partially adjust toward the part-A frictionless setting, responding to the *entire expected future* of the target $Y^*$ and exports $S$; the adjustment speed $1-\lambda_1$ falls as the cost $d$ of changing $g$ rises.
 ```
 
-**5.** (*Cass-Koopmans optimum growth problem*) A planner wants to choose (consumption, capital) sequences that maximize
+```{exercise}
+:label: ex-ch09-5
+
+(*Cass-Koopmans optimum growth problem*) A planner wants to choose (consumption, capital) sequences that maximize
 
 $$
 \sum_{t=0}^{\infty} \beta^t \left( u_0 c_t - \frac{u_1}{2} c_t^2 \right), \qquad u_0, u_1 > 0
@@ -2032,8 +2051,9 @@ $$
 &nbsp;&nbsp;&nbsp;&nbsp;**D.** Prove that as $t \to \infty$ the solution for $k_{t+1}$ in (*) converges to $\bar{k}$.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**E.** Prove that consumption increases as capital increases toward its steady-state value.
+```
 
-```{admonition} Solution to Exercise 5
+```{solution} ex-ch09-5
 :class: dropdown
 
 **A.** Use $c_t=f_0k_t-k_{t+1}$ and differentiate $\sum_t\beta^t(u_0c_t-\tfrac{u_1}{2}c_t^2)$ with respect to $k_{t+1}$:
@@ -2062,7 +2082,10 @@ which is (*). It satisfies transversality because $|1/(\beta f_0)|<1$ keeps $k_t
 **E.** $c_t=f_0k_t-k_{t+1}=\big(f_0-\tfrac{1}{\beta f_0}\big)k_t-\bar k\big(1-\tfrac{1}{\beta f_0}\big)$. The coefficient $f_0-\tfrac{1}{\beta f_0}>0$ (since $f_0>1>\tfrac{1}{\beta f_0}$), so consumption rises as $k$ rises toward $\bar k$.
 ```
 
-**6.** A consumer is assumed to face the sequence of budget constraints
+```{exercise}
+:label: ex-ch09-6
+
+A consumer is assumed to face the sequence of budget constraints
 
 $$
 A_{t+1} = (1 + r) A_t + (1 + r)(y_t - c_t), \qquad t = 0, 1, 2, \ldots, \tag{$\dagger$}
@@ -2091,8 +2114,9 @@ A_t = \sum_{i=0}^{t-1} (1 + r)^{i+1}(y_{t-1-i} - c_{t-1-i}) + (1 + r)^t A_0.
 $$
 
 Interpret this result.
+```
 
-```{admonition} Solution to Exercise 6
+```{solution} ex-ch09-6
 :class: dropdown
 
 Rewrite (†) as $A_{t+1}=(1+r)(A_t+y_t-c_t)$, i.e. $A_t=c_t-y_t+\dfrac{A_{t+1}}{1+r}$. Iterating forward $T$ steps,
@@ -2118,7 +2142,10 @@ $$
 *Interpretation:* current assets equal the initial stock compounded at $1+r$, plus the compounded history of past saving (income minus consumption).
 ```
 
-**7.** Suppose that portfolio equilibrium is described by Cagan's equation:
+```{exercise}
+:label: ex-ch09-7
+
+Suppose that portfolio equilibrium is described by Cagan's equation:
 
 $$
 m_t - p_t = -1(p_{t+1}^e - p_t), \qquad t = 0, 1, 2, \ldots,
@@ -2155,8 +2182,9 @@ m_t = 11 \lambda^t, \qquad t = 5, 6, 7, 8, \ldots.
 $$
 
 Compute the equilibrium values of $p_t$ for $t = 0, 1, 2, 3, 4, 5, 6$ assuming that $\lambda = 1.5$. How does this time path for $\{p_t\}$ compare with that computed in A(ii)? Graph the two paths.
+```
 
-```{admonition} Solution to Exercise 7
+```{solution} ex-ch09-7
 :class: dropdown
 
 With $p_{t+1}^e=p_{t+1}$ the equation is $m_t-p_t=-(p_{t+1}-p_t)$, i.e. $p_t=\tfrac12 m_t+\tfrac12 p_{t+1}$. Solving forward,
@@ -2181,7 +2209,10 @@ $$
 The anticipated future money increase raises the price level **immediately** (already $p_0=20.47>20$), with the gap widening as $t=5$ approaches and then settling at the constant ratio $11/10$ for $t\ge5$. Graphing the two paths, the (B) path lies just above (A ii) and pulls away up to the jump date — the signature of forward-looking rational expectations.
 ```
 
-**8.** (Advertising) A monopolist faces the following demand curve for his product,
+```{exercise}
+:label: ex-ch09-8
+
+(Advertising) A monopolist faces the following demand curve for his product,
 
 $$
 p_t = A_0 - A_1 Q_t + g(L) a_t + u_t, \qquad A_0, A_1 > 0,
@@ -2198,8 +2229,9 @@ where $d(L) = \sum_{j=0}^{n} d_j L^j$. In (1), $s_t$ is a shock to costs, $\frac
 &nbsp;&nbsp;&nbsp;&nbsp;**A.** Find the Euler equations for this problem.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**B.** Argue that the solution will be linear laws of motion for $(Q_t, a_t)$ in which each of $(Q_t, a_t)$ depends on lagged values of both $Q$ and $a$, and current and future values of all of $(u, s, w)$.
+```
 
-```{admonition} Solution to Exercise 8
+```{solution} ex-ch09-8
 :class: dropdown
 
 **A.** Substitute the demand curve, so the date-$t$ payoff is
@@ -2219,7 +2251,10 @@ where $d(\beta L^{-1})=\sum_j d_j\beta^jL^{-j}$ and $g(\beta L^{-1})=\sum_j g_j\
 **B.** Eliminating $a_t=\gamma^{-1}[g(\beta L^{-1})Q_t-w_t]$ from the first equation gives a single two-sided difference equation in $Q_t$ whose characteristic polynomial has the *reciprocal-pairs* property (zeros in pairs $z,\beta z^{-1}$). Factoring it as $c(\beta L^{-1})c(L)$ and solving the stable zeros backward and the unstable zeros forward — imposing the transversality conditions — writes $Q_t$ in terms of its own lags and of current and future $(u,s,w)$; then $a_t=\gamma^{-1}[g(\beta L^{-1})Q_t-w_t]$ inherits the same dependence. Because output and advertising interact through $g(L)$, each of $(Q_t,a_t)$ depends on lagged values of *both* and on the entire expected future of all three forcing sequences — the bivariate version of the solution method of Sections 8–10.
 ```
 
-**9.** (Time to build with two processes)
+```{exercise}
+:label: ex-ch09-9
+
+(Time to build with two processes)
 
 Consider a monopolist whose output satisfies
 
@@ -2250,8 +2285,9 @@ subject to (1) and (2), with $\{n_{1s}, s = -1, \ldots, -m\}$, $\{n_{2s}, s = -1
 &nbsp;&nbsp;&nbsp;&nbsp;**A.** Find the Euler equations for this problem.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**B.** Indicate the form of the optimum decision rules for $(n_{1t}, n_{2t})$.
+```
 
-```{admonition} Solution to Exercise 9
+```{solution} ex-ch09-9
 :class: dropdown
 
 **A.** With $Q_t=f(L)n_{1t}+g(L)n_{2t}$ and revenue $p_tQ_t=(A_0-A_1Q_t+u_t)Q_t$, differentiate $\sum_t\beta^t\{p_tQ_t-w_t(n_{1t}+n_{2t})\}$. Since $n_{1t}$ enters $Q_s$ for $s=t,\dots,t+m$ through $f(L)$, and $n_{2t}$ through $g(L)$,
@@ -2266,7 +2302,10 @@ with $f(\beta L^{-1})=\sum_j f_j\beta^jL^{-j}$ and $g(\beta L^{-1})=\sum_j g_j\b
 **B.** Substituting $Q_t=f(L)n_{1t}+g(L)n_{2t}$ turns the pair into a coupled two-sided system in $(n_{1t},n_{2t})$. Its characteristic matrix polynomial has zeros in reciprocal pairs $z,\beta z^{-1}$ and admits a factorization $C(\beta L^{-1})'C(L)$ with the zeros of $\det C(z)$ outside $\sqrt\beta$. Solving the stable factor backward and the unstable factor forward yields optimal rules in which each of $(n_{1t},n_{2t})$ is a linear function of lagged $n_1,n_2$ and of current and expected future $u$ and $w$. The different lag polynomials $f(L)$ (fast) and $g(L)$ (slow, "time to build") lead the firm to split labor between the two processes so as to deliver output when it is most valuable.
 ```
 
-**10.** At time $t$, a farmer plants $A_t$ units of land from which he produces $y_{t+1} = f_1 A_t$ units of output available to be sold at time $(t + 1)$ at price $p_{t+1}$ where $f_1 > 0$. If $A_t$ units of land are planted, the farmer's costs at time $t$ are $c_0 A_t + (c_1/2) A_t^2 + c_2 A_t A_{t-1}$, where $c_0, c_1, c_2 > 0$. The term $c_2 A_t A_{t-1}$ reflects the wearing out of the land from two successive heavy plantings. The price of output $p_t$ obeys the first-order difference equation
+```{exercise}
+:label: ex-ch09-10
+
+At time $t$, a farmer plants $A_t$ units of land from which he produces $y_{t+1} = f_1 A_t$ units of output available to be sold at time $(t + 1)$ at price $p_{t+1}$ where $f_1 > 0$. If $A_t$ units of land are planted, the farmer's costs at time $t$ are $c_0 A_t + (c_1/2) A_t^2 + c_2 A_t A_{t-1}$, where $c_0, c_1, c_2 > 0$. The term $c_2 A_t A_{t-1}$ reflects the wearing out of the land from two successive heavy plantings. The price of output $p_t$ obeys the first-order difference equation
 
 $$
 p_{t+1} = \alpha p_t
@@ -2293,8 +2332,9 @@ where $L$ is a linear function. Compute actual numerical values for the linear c
 &nbsp;&nbsp;&nbsp;&nbsp;**C.** Using your answer to B, describe how you would expect the farmer's supply of output next period, $y_{t+1} = f_1 A_t$, to vary with this period's price, $p_t$. When is supply $y_{t+1}$ to vary inversely with $p_t$?
 
 &nbsp;&nbsp;&nbsp;&nbsp;**D.** Use this example to illustrate the general observation that decision rules change whenever the economic environment changes.
+```
 
-```{admonition} Solution to Exercise 10
+```{solution} ex-ch09-10
 :class: dropdown
 
 **A.** $A_t$ enters revenue $\beta^{t+1}p_{t+1}f_1A_t$, its own cost $\beta^t[c_0A_t+\tfrac{c_1}{2}A_t^2+c_2A_tA_{t-1}]$, and next period's cost through $\beta^{t+1}c_2A_{t+1}A_t$. The first-order condition is
@@ -2322,7 +2362,10 @@ The coefficient on $p_t$ is $\dfrac{10\alpha}{2+\alpha}$:
 **D.** The coefficients of the acreage rule depend on $\alpha$, a parameter of the *price process*, not of the farmer's technology or tastes. Change the environment (here $\alpha$) and the decision rule changes — an instance of the Lucas (1976) critique: reduced-form supply responses are not policy-invariant.
 ```
 
-**11.** A social planner wants to maximize the criterion
+```{exercise}
+:label: ex-ch09-11
+
+A social planner wants to maximize the criterion
 
 $$
 \sum_{t=0}^{\infty} b^t \{ u_1(c_t - a) - (\tfrac{1}{2}) u_2(c_t - a)^2 - u_3 n_t - (\tfrac{1}{2}) u_4 n_t^2 \}, \tag{1}
@@ -2363,8 +2406,9 @@ $$
 subject to (3), by choice of $c$ and $n$. (In words, find the utility maximizing sustainable levels of consumption and labor.) Solve this problem, finding an explicit formula for the "Golden rule" employment level, $n_g$.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**D.** Does $n_g = \bar{n}$, in general? If not, describe special settings of the parameter values for which $n_g = \bar{n}$. Interpret these special settings.
+```
 
-```{admonition} Solution to Exercise 11
+```{solution} ex-ch09-11
 :class: dropdown
 
 Write $c_t=fn_t-n_{t+1}-g$ and let $MU_t\equiv u_1-u_2(c_t-a)$ be the marginal utility of consumption.

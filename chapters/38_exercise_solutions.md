@@ -1197,7 +1197,7 @@ $$
 c(L)=\frac{c_0+(c_1-\rho c_0)L}{1-\rho L}. \qquad\blacksquare
 $$
 
-(Exercise 21 extends the same argument: imposing
+({numref}`ex-21` extends the same argument: imposing
 $P[x_{t+k}\mid x_t,\dots]=\rho^k\,P[x_{t+1}\mid x_t,\dots]$ for *every* $k\ge1$
 adds no restriction beyond the $k=2$ case — the recursion $c_{j+1}=\rho c_j$ for
 $j\ge1$ is already implied — so $c(L)$ is the *same* ARMA(1,1) above.)
@@ -1209,7 +1209,7 @@ $j\ge1$ is already implied — so $c(L)$ is the *same* ARMA(1,1) above.)
 As written, setting $k=1$ in $P[x_{t+k}\mid\cdot]=\rho^k P[x_{t+1}\mid\cdot]$ forces
 $\rho=1$, so the intended condition is
 $P[x_{t+k}\mid x_t,\dots]=\rho^{\,k-1}\,P[x_{t+1}\mid x_t,\dots]$ for all $k\ge1$.
-With that reading the answer is the ARMA(1,1) of Exercise 20.
+With that reading the answer is the ARMA(1,1) of {numref}`ex-20`.
 ```
 
 Using the Wold representation $x_t=c(L)\epsilon_t$, the $k$-step forecast is
@@ -1231,7 +1231,7 @@ c(L)=c_0+\sum_{j\ge1}\rho^{\,j-1}c_1L^j
 =\frac{c_0+(c_1-\rho c_0)L}{1-\rho L},
 $$
 
-identical to Exercise 20: the whole family of conditions collapses to the same
+identical to {numref}`ex-20`: the whole family of conditions collapses to the same
 ARMA(1,1). Imposing it for all $k\ge1$ therefore adds nothing beyond the
 two-step ($k=2$) restriction.
 ````
@@ -1385,7 +1385,7 @@ $$
 
 using $g_{xX}=g_x$. The series $\tilde x_t=\theta(L)X_t$ is the **one-sided**
 ("real-time") seasonally adjusted estimate. It differs from the two-sided smoother
-of Exercise 2, $\hat x_t=\dfrac{g_x(z)}{g_X(z)}X_t$, which uses future $X$ as well:
+of {numref}`ex-2`, $\hat x_t=\dfrac{g_x(z)}{g_X(z)}X_t$, which uses future $X$ as well:
 $\tilde x$ is the realizable causal projection, $\hat x$ the (generally superior)
 two-sided projection. They coincide only when the optimal filter happens to be
 one-sided.
@@ -1408,7 +1408,7 @@ $$
 =h(L)\,d(L)\,a_t ,
 $$
 
-by the geometric-lead identity (the same manipulation as Exercise 11). Dividing
+by the geometric-lead identity (the same manipulation as {numref}`ex-11`). Dividing
 by $d(L)$ and using $\phi=\theta d$,
 
 $$
@@ -1545,14 +1545,14 @@ $$
 (I checked the closed form on an AR(1), $c(L)=1/(1-\rho L)$: it collapses to
 $h(L)=\rho/(1-\rho\lambda)$, matching the direct sum
 $\sum_j\lambda^j\rho^{\,j+1}x_t$.) This is the rational form behind formula
-{eq}`eq-88`; Exercise 25 is its $\lambda\to1$ limit.
+{eq}`eq-88`; {numref}`ex-25` is its $\lambda\to1$ limit.
 ```
 
 ````{solution} ex-25
 
 ```{note}
 The Beveridge–Nelson permanent/cyclical decomposition is the $\lambda\to1$ limit
-of Exercise 24. The punchline (parts E–F) is that the cyclical filter
+of {numref}`ex-24`. The punchline (parts E–F) is that the cyclical filter
 $[c(L)-c(1)]/(1-L)$ is **not** invertible — $c(L)-c(1)$ has a unit root — so it is
 not a Wold representation, and applying it series-by-series does **not** preserve
 Granger non-causality.
@@ -1567,7 +1567,7 @@ $$
 =\frac{c(L)-c(1)}{L-1}\epsilon_t,
 $$
 
-which is exactly the Exercise 24 expression $\dfrac{c(L)-c(\lambda)}{L-\lambda}$
+which is exactly the {numref}`ex-24` expression $\dfrac{c(L)-c(\lambda)}{L-\lambda}$
 evaluated at $\lambda=1$ (equivalently the Hansen–Sargent formula {eq}`eq-90`
 with $\lambda=1$). The limit exists because $\sum_{k\ge1}c_{m+k}$ converges
 ($c$ square-summable, and $c(1)=\sum c_k$ finite). $\blacksquare$
@@ -1616,7 +1616,7 @@ exactly the subtlety analyzed by Hansen and Sargent 1980.)
 **F. Bivariate Beveridge–Nelson filtering and Granger causality.** Each series is
 passed through its *own* univariate filter, $s_{it}=\bigl[1-c_i(1)/c_i(L)\bigr]
 z_{it}$ with **different** $c_1\ne c_2$. As in the seasonal-adjustment warning of
-Exercise 10, applying two *different* (and here non-invertible) filters to the two
+{numref}`ex-10`, applying two *different* (and here non-invertible) filters to the two
 series turns a one-sided cross-projection into a two-sided one. Therefore
 **Granger non-causality is not preserved**: even if $z_2$ fails to Granger-cause
 $z_1$, the filtered $s_2$ can spuriously Granger-cause $s_1$. The Beveridge–Nelson

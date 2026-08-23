@@ -6,7 +6,7 @@ $$
 g_{yx}(z)/g_x(z) = [g_{yx}(z)/d(z^{-1})]_{+}(1/d(z)\sigma^2)
 $$
 
-where $g_x(z) = \sigma^2 d(z)d(z^{-1})$. {cite:t}`sims1972money` proved the important result that these two projections are equal if and only if lagged $y$'s fail linearly to help predict $x$, given lagged $x$'s. We shall first prove Sims's result in a different way than he did. The method is in the spirit of Wiener's derivation of the Wiener-Kolmogorov prediction formula and has certain advantages when it comes to working Exercises 6–13.
+where $g_x(z) = \sigma^2 d(z)d(z^{-1})$. {cite:t}`sims1972money` proved the important result that these two projections are equal if and only if lagged $y$'s fail linearly to help predict $x$, given lagged $x$'s. We shall first prove Sims's result in a different way than he did. The method is in the spirit of Wiener's derivation of the Wiener-Kolmogorov prediction formula and has certain advantages when it comes to working {numref}`ex-6` through {numref}`ex-13`.
 
 We consider a jointly covariance stationary stochastic process $\{y_t,x_t\}$ with $Ex_t = Ey_t = 0$ and with covariance generating functions $g_x(z), g_y(z), g_{yx}(z)$. We assume that $x$ possesses an autoregressive representation and that both $y$ and $x$ are linearly indeterministic. We now consider the projection of $x_t$ on past values of $x$ and past values of $y$:
 

@@ -268,7 +268,10 @@ and the moving-spectrum diagnostics of {doc}`complex demodulation <41_comp_demod
 
 ## Exercises
 
-**1.** *(Why the periodogram is inconsistent, and what averaging buys.)* Let $\{X_t\}$ be Gaussian white
+```{exercise} Why the periodogram is inconsistent, and what averaging buys
+:label: ex-07a-1
+
+Let $\{X_t\}$ be Gaussian white
 noise with mean zero and variance $\sigma^2$, so $S(f)=\sigma^2$ (flat), and take $\Delta=1$.
 
 &nbsp;&nbsp;**A.** Using {eq}`eq-fft-Eperio` and {eq}`eq-fft-varperio`, state $E(I_k)$ and
@@ -282,8 +285,9 @@ find the distribution of $2rS_k/S(f_k)$ and hence $E(S_k)$ and $\operatorname{va
 &nbsp;&nbsp;**C.** With the total sample size $n$ fixed, describe the trade-off you face in choosing the
 segment length $m$: what happens to the frequency resolution and to $\operatorname{var}(S_k)$ as $m$
 increases? Relate the trade-off to the uncertainty principle of {doc}`05a_uncertainty_principle`.
+```
 
-```{admonition} Solution to Exercise 1
+```{solution} ex-07a-1
 :class: dropdown
 
 **A.** With $S(f)=\sigma^2$ constant, {eq}`eq-fft-Eperio` gives $E(I_k)\approx\sigma^2$ (the Fejér-kernel
@@ -319,7 +323,10 @@ time–frequency uncertainty principle of {doc}`05a_uncertainty_principle`: a wi
 long in time, leaving fewer independent stretches to average.
 ```
 
-**2.** *(The bispectrum sees what the spectrum cannot.)* Let $\{\varepsilon_t\}$ be i.i.d. with mean zero,
+```{exercise} The bispectrum sees what the spectrum cannot
+:label: ex-07a-2
+
+Let $\{\varepsilon_t\}$ be i.i.d. with mean zero,
 variance $\sigma^2$, symmetric ($E\varepsilon_t^3=0$), and define the nonlinear moving average
 
 $$
@@ -335,8 +342,9 @@ exhibit a lag pair $(\sigma,\tau)$ at which it is non-zero. Conclude that the bi
 
 &nbsp;&nbsp;**C.** What does a non-zero estimated bicoherence $\hat\rho$ tell you about a process, and how
 does this exercise motivate looking beyond the spectrum for economic series such as asset returns?
+```
 
-```{admonition} Solution to Exercise 2
+```{solution} ex-07a-2
 :class: dropdown
 
 **A.** $EX_t=E\varepsilon_t+a\,E\varepsilon_{t-1}E\varepsilon_{t-2}=0$. For $k\neq0$,

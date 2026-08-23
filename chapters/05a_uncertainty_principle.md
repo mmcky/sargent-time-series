@@ -232,8 +232,8 @@ spending it in the other.
 
 ## Exercise
 
-```{admonition} Exercise: the duration–bandwidth product
-:class: tip
+```{exercise} The duration–bandwidth product
+:label: ex-05a-1
 
 1. **Reproduce the floor.** For the Gaussian sequence $c_k = e^{-k^2/2s^2}$ on a long grid
    $|k|\le K$, compute $\Delta_t$ from {eq}`eq-up-4` and $\Delta_\omega$ from {eq}`eq-up-5`

@@ -271,8 +271,8 @@ feature of the data, but *what it means* depends on the policy regime that gener
 — which is, once more, the weighting-spectrum lesson of Sims's approximation formula and the
 substantive lesson of the Lucas critique.
 
-```{admonition} Exercise
-:class: tip
+```{exercise}
+:label: ex-36e-1
 
 Let $\mu_t$ have spectral density $S_{\mu\mu}$, and let $\bar\mu_t(\beta)$ be the Lucas filter
 {eq}`eq-lw-filter` with transfer function {eq}`eq-lw-gain`.
@@ -286,7 +286,7 @@ $\gamma(e^{-i\omega})$, and identify the weights. Conclude that the coefficient 
 $\beta\to1$.
 ```
 
-```{admonition} Solution
+```{solution} ex-36e-1
 :class: dropdown
 
 **A.** At $\omega=0$, $\cos\omega=1$, so the denominator of {eq}`eq-lw-gain` is

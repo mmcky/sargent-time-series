@@ -555,7 +555,10 @@ The next chapter combines aspects of Chapters IX and X to study linear stochasti
 
 ## EXERCISES[^fn-10-10]
 
-**1.** Let the demand for money be governed by
+```{exercise}
+:label: ex-ch10-1
+
+Let the demand for money be governed by
 
 $$
 m_t = p_t + ky + u_t
@@ -570,8 +573,9 @@ m_t = \alpha p_t + \text{constant} + \text{residual}_t,
 $$
 
 by least squares, and testing whether $\alpha = 1$. In arbitrarily large samples, will this procedure lead him to conclude the truth, namely that $\alpha = 1$? If this procedure is flawed provide a better one and defend it.
+```
 
-```{admonition} Solution to Exercise 1
+```{solution} ex-ch10-1
 :class: dropdown
 
 **No.** The least squares slope of $m_t$ on $p_t$ converges in large samples to the population projection coefficient $\alpha=\operatorname{Cov}(m_t,p_t)/\operatorname{Var}(p_t)$. The catch is that the maintained orthogonality is $Eu_tm_t=0$ — the disturbance is orthogonal to $m_t$, **not** to the regressor $p_t$. Writing $p_t=m_t-ky-u_t$ gives $\operatorname{Cov}(u_t,p_t)=\operatorname{Cov}(u_t,m_t)-\operatorname{Var}(u_t)=-\sigma_u^2$, so $\operatorname{Cov}(m_t,p_t)=\operatorname{Var}(p_t)-\sigma_u^2$ and
@@ -591,7 +595,10 @@ $$
 with intercept $-ky$. Because the regressor $m_t$ is orthogonal to the error $u_t$, OLS of $p_t$ on $m_t$ consistently estimates the structural coefficient; testing whether that slope equals $1$ correctly tests the absence of money illusion.
 ```
 
-**2.** Suppose that the expectations theory of the term structure is correct and that
+```{exercise}
+:label: ex-ch10-2
+
+Suppose that the expectations theory of the term structure is correct and that
 
 $$
 R_{2t} = \tfrac{1}{2}[R_{1t} + E_t R_{1t+1}]
@@ -604,8 +611,9 @@ R_{2t} - \tfrac{1}{2}[R_{1t} + R_{1t+1}] = \alpha + \beta R_{2t-1} + \lambda R_{
 $$
 
 where $u_t$ is a least squares residual obeying $Eu_t = Eu_t R_{2t-1} = Eu_t R_{1t-1} = 0$.
+```
 
-```{admonition} Solution to Exercise 2
+```{solution} ex-ch10-2
 :class: dropdown
 
 Rewrite the dependent variable using the theory $R_{2t}=\tfrac12[R_{1t}+E_tR_{1t+1}]$, so that $E_tR_{1t+1}=2R_{2t}-R_{1t}$:
@@ -623,11 +631,15 @@ $$
 Equivalently, forecast revisions cannot be predicted from past information (the martingale property of Section 7); a nonzero $\alpha,\beta,$ or $\lambda$ would be evidence against the expectations theory.
 ```
 
-Use the following information to solve problems 3–8. Let $Y$ and $X \equiv (x_0, x_1, \ldots, x_n)$ be random variables with known means and variances, with $x_0 \equiv 1$.
+Use the following information to solve {numref}`ex-ch10-3` through {numref}`ex-ch10-8`. Let $Y$ and $X \equiv (x_0, x_1, \ldots, x_n)$ be random variables with known means and variances, with $x_0 \equiv 1$.
 
-**3.** Prove that if $Ex_1 x_2 = 0$, then $P[Y|x_1, x_2] = P[Y|x_1] + P[Y|x_2]$.
+```{exercise}
+:label: ex-ch10-3
 
-```{admonition} Solution to Exercise 3
+Prove that if $Ex_1 x_2 = 0$, then $P[Y|x_1, x_2] = P[Y|x_1] + P[Y|x_2]$.
+```
+
+```{solution} ex-ch10-3
 :class: dropdown
 
 Write $P[Y|x_1,x_2]=a_1x_1+a_2x_2$. The normal equations $E(Y-a_1x_1-a_2x_2)x_j=0$, $j=1,2$, are
@@ -645,16 +657,20 @@ $$
 which are exactly the coefficients of the univariate projections $P[Y|x_1]=\dfrac{EYx_1}{Ex_1^2}x_1$ and $P[Y|x_2]=\dfrac{EYx_2}{Ex_2^2}x_2$. Hence $P[Y|x_1,x_2]=P[Y|x_1]+P[Y|x_2]$: orthogonal regressors can be projected on one at a time and the results added.
 ```
 
-**4.** Prove that if $E(x_1, x_2, \ldots, x_n) = (0, 0, \ldots, 0)$, then
+```{exercise}
+:label: ex-ch10-4
+
+Prove that if $E(x_1, x_2, \ldots, x_n) = (0, 0, \ldots, 0)$, then
 
 $$
 P[Y|1, x_1, x_2, \ldots, x_n] = P[Y|1] + P[Y|x_1, x_2, \ldots, x_n].
 $$
+```
 
-```{admonition} Solution to Exercise 4
+```{solution} ex-ch10-4
 :class: dropdown
 
-Because $Ex_i=0$ for $i\ge1$, each $x_i$ is orthogonal to the constant $x_0\equiv1$, since $E(1\cdot x_i)=Ex_i=0$. So $\{1\}$ and $\{x_1,\dots,x_n\}$ are two orthogonal blocks of regressors and the argument of Exercise 3 applies blockwise.
+Because $Ex_i=0$ for $i\ge1$, each $x_i$ is orthogonal to the constant $x_0\equiv1$, since $E(1\cdot x_i)=Ex_i=0$. So $\{1\}$ and $\{x_1,\dots,x_n\}$ are two orthogonal blocks of regressors and the argument of {numref}`ex-ch10-3` applies blockwise.
 
 Write $P[Y|1,x_1,\dots,x_n]=a_0+\sum_{i\ge1}a_ix_i$. The normal equation from $x_0=1$ is $EY=a_0+\sum_i a_iEx_i=a_0$, so $a_0=EY=P[Y|1]$. The remaining equations
 
@@ -669,9 +685,13 @@ P[Y|1,x_1,\dots,x_n]=P[Y|1]+P[Y|x_1,\dots,x_n].
 $$
 ```
 
-**5.** Prove that if $Ex_1 x_2 = 0$, then $P[x_1|x_2] = 0$.
+```{exercise}
+:label: ex-ch10-5
 
-```{admonition} Solution to Exercise 5
+Prove that if $Ex_1 x_2 = 0$, then $P[x_1|x_2] = 0$.
+```
+
+```{solution} ex-ch10-5
 :class: dropdown
 
 $P[x_1|x_2]=a x_2$, where the normal equation $E(x_1-ax_2)x_2=0$ gives
@@ -683,9 +703,13 @@ $$
 Hence $P[x_1|x_2]=0$: the best linear predictor of $x_1$ from a variable $x_2$ orthogonal to it is zero.
 ```
 
-**6.** Let $c$, $d$ be real numbers. Prove that $P[cY_1 + dY_2|X] = cP[Y_1|X] + dP[Y_2|X]$ where $Y_1$ and $Y_2$ are random variables.
+```{exercise}
+:label: ex-ch10-6
 
-```{admonition} Solution to Exercise 6
+Let $c$, $d$ be real numbers. Prove that $P[cY_1 + dY_2|X] = cP[Y_1|X] + dP[Y_2|X]$ where $Y_1$ and $Y_2$ are random variables.
+```
+
+```{solution} ex-ch10-6
 :class: dropdown
 
 Let $P[Y_1|X]=Xa$ and $P[Y_2|X]=Xb$, so by the orthogonality principle $E(Y_1-Xa)x_i=0$ and $E(Y_2-Xb)x_i=0$ for every $i$. Consider the candidate $X(ca+db)$. For each $i$,
@@ -697,22 +721,26 @@ $$
 Thus $X(ca+db)$ satisfies the orthogonality conditions that *uniquely* determine the projection of $cY_1+dY_2$ on $X$. Therefore $P[cY_1+dY_2|X]=cP[Y_1|X]+dP[Y_2|X]$.
 ```
 
-**7.** Use 3, 5, and 6 to prove the Kalman filter (recursive projection) formula, {eq}`eq-10-15-prime`:
+```{exercise}
+:label: ex-ch10-7
+
+Use 3, 5, and 6 to prove the Kalman filter (recursive projection) formula, {eq}`eq-10-15-prime`:
 
 $$
 P[Y|\Omega, X] = P[Y|\Omega] + P\{(Y - P[Y|\Omega])|(X - P[X|\Omega])\}
 $$
 
 where $\Omega$ and $X$ are random variables.
+```
 
-```{admonition} Solution to Exercise 7
+```{solution} ex-ch10-7
 :class: dropdown
 
 Let $\tilde X=X-P[X|\Omega]$ be the part of $X$ orthogonal to $\Omega$. By the orthogonality principle each component of $\tilde X$ is orthogonal to $\Omega$, and $(\Omega,X)$ and $(\Omega,\tilde X)$ span the same linear space, so $P[Y|\Omega,X]=P[Y|\Omega,\tilde X]$.
 
-- Since $\Omega$ and $\tilde X$ are orthogonal blocks, **Exercise 3** (applied blockwise) gives $P[Y|\Omega,\tilde X]=P[Y|\Omega]+P[Y|\tilde X]$.
-- Split $Y=P[Y|\Omega]+(Y-P[Y|\Omega])$ and use **Exercise 6** (linearity): $P[Y|\tilde X]=P\big[P[Y|\Omega]\,\big|\,\tilde X\big]+P\big[Y-P[Y|\Omega]\,\big|\,\tilde X\big]$.
-- The first term vanishes: $P[Y|\Omega]$ is a linear combination of elements of $\Omega$, and $\tilde X\perp\Omega$, so $P[Y|\Omega]$ is orthogonal to $\tilde X$; by **Exercise 5**, $P\big[P[Y|\Omega]\,\big|\,\tilde X\big]=0$.
+- Since $\Omega$ and $\tilde X$ are orthogonal blocks, {numref}`ex-ch10-3` (applied blockwise) gives $P[Y|\Omega,\tilde X]=P[Y|\Omega]+P[Y|\tilde X]$.
+- Split $Y=P[Y|\Omega]+(Y-P[Y|\Omega])$ and use {numref}`ex-ch10-6` (linearity): $P[Y|\tilde X]=P\big[P[Y|\Omega]\,\big|\,\tilde X\big]+P\big[Y-P[Y|\Omega]\,\big|\,\tilde X\big]$.
+- The first term vanishes: $P[Y|\Omega]$ is a linear combination of elements of $\Omega$, and $\tilde X\perp\Omega$, so $P[Y|\Omega]$ is orthogonal to $\tilde X$; by {numref}`ex-ch10-5`, $P\big[P[Y|\Omega]\,\big|\,\tilde X\big]=0$.
 
 Combining,
 
@@ -723,9 +751,13 @@ $$
 which is {eq}`eq-10-15-prime`.
 ```
 
-**8.** Interpret $Y$, $\Omega$, and $X$ as sets, and $P[Y|\Omega, X]$ as $Y \cap (\Omega \cup X)$. Derive the Kalman filter formula using Venn diagrams. (Interpret $Y - X$ as $Y \cap X^c$ where $X^c$ is the complement of $X$.)
+```{exercise}
+:label: ex-ch10-8
 
-```{admonition} Solution to Exercise 8
+Interpret $Y$, $\Omega$, and $X$ as sets, and $P[Y|\Omega, X]$ as $Y \cap (\Omega \cup X)$. Derive the Kalman filter formula using Venn diagrams. (Interpret $Y - X$ as $Y \cap X^c$ where $X^c$ is the complement of $X$.)
+```
+
+```{solution} ex-ch10-8
 :class: dropdown
 
 Draw three overlapping circles $Y$, $\Omega$, $X$, and read a projection as "the part of the first set covered by the others":
@@ -749,7 +781,10 @@ $$
 the set-theoretic counterpart of the *orthogonality* of $P[Y|\Omega]$ and the update term. The Venn picture reproduces the Kalman recursion: the information in $X$ beyond $\Omega$ is the crescent $X\cap\Omega^{c}$, and it adds the disjoint sliver $Y\cap X\cap\Omega^{c}$ to the forecast $Y\cap\Omega$.
 ```
 
-**9.** The labor supply schedule is given by
+```{exercise}
+:label: ex-ch10-9
+
+The labor supply schedule is given by
 
 $$
 N_t = \gamma(w_t - \hat{E}p_t), \qquad \gamma > 0
@@ -784,8 +819,9 @@ N^* = \phi w + h.
 $$
 
 Is this a correct policy conclusion?
+```
 
-```{admonition} Solution to Exercise 9
+```{solution} ex-ch10-9
 :class: dropdown
 
 **A.** Workers estimate $p_t$ by the projection on what they see, $\hat Ep_t=P[p_t\mid1,w_t]=a_0+a_1w_t$. With $Ew_t=0$ and $Ep_t=k$,
@@ -810,7 +846,10 @@ $$
 a constant with slope $\gamma$, **not** $\phi$. To hit a target $N^*$ one needs $\bar w=k+N^*/\gamma$, not the $w$ solving $N^*=\phi w+h$. The high-$R^2$ regression estimated under the old regime cannot predict behavior under the new one.
 ```
 
-**10.** The consumption function is given by
+```{exercise}
+:label: ex-ch10-10
+
+The consumption function is given by
 
 $$
 C_t = c(Y_t - T_t^*)
@@ -837,8 +876,9 @@ where $v_t$ is a serially uncorrelated random variable with mean zero and varian
 **A.** Derive an operational consumption function of the form $C_t = \beta Y_t$ and give an explicit formula relating $\beta$ to the parameters $c$, $\sigma_v^2$, and $\sigma_T^2$.
 
 **B.** Suppose the Congress increases the volatility of taxes by an extraordinary amount. What happens to the consumption function?
+```
 
-```{admonition} Solution to Exercise 10
+```{solution} ex-ch10-10
 :class: dropdown
 
 **A.** Consumers form $T_t^*=P[T_t\mid Y_t]$. With mean-zero variables (projecting through the origin),
@@ -859,10 +899,13 @@ $$
 \beta\ \longrightarrow\ c\cdot\frac{6\sigma_T^2}{9\sigma_T^2}=\frac{2c}{3}.
 $$
 
-The marginal propensity to consume out of *measured* income falls (from near $c$ when taxes are stable toward $2c/3$). Intuitively, more volatile taxes make income a stronger signal of taxes — since $Y_t=3T_t+v_t$ is then dominated by $3T_t$ — so consumers attribute more of any income movement to perceived taxes and spend less of it. As in Exercise 9, the slope of the consumption function is not invariant to the policy regime.
+The marginal propensity to consume out of *measured* income falls (from near $c$ when taxes are stable toward $2c/3$). Intuitively, more volatile taxes make income a stronger signal of taxes — since $Y_t=3T_t+v_t$ is then dominated by $3T_t$ — so consumers attribute more of any income movement to perceived taxes and spend less of it. As in {numref}`ex-ch10-9`, the slope of the consumption function is not invariant to the policy regime.
 ```
 
-**11.** *(Combining two noisy signals.)* Let $s,n_1,n_2$ be mutually orthogonal, mean-zero random variables with variances $\sigma_s^2,\sigma_1^2,\sigma_2^2$. An agent observes two noisy measurements of $s$,
+```{exercise}
+:label: ex-ch10-11
+
+*(Combining two noisy signals.)* Let $s,n_1,n_2$ be mutually orthogonal, mean-zero random variables with variances $\sigma_s^2,\sigma_1^2,\sigma_2^2$. An agent observes two noisy measurements of $s$,
 
 $$
 x_1=s+n_1,\qquad x_2=s+n_2 .
@@ -873,8 +916,9 @@ $$
 &nbsp;&nbsp;&nbsp;&nbsp;**B.** Find the two-signal estimate $P[s\mid x_1,x_2]$.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**C.** Show that the mean squared error $\Sigma=E(s-P[s\mid x_1,x_2])^2$ satisfies $\dfrac{1}{\Sigma}=\dfrac{1}{\sigma_s^2}+\dfrac{1}{\sigma_1^2}+\dfrac{1}{\sigma_2^2}$ — that is, *precisions add*.
+```
 
-```{admonition} Solution to Exercise 11
+```{solution} ex-ch10-11
 :class: dropdown
 
 **A.** $P[s\mid x_1]=a x_1$ with $a=\dfrac{E(sx_1)}{Ex_1^2}=\dfrac{\sigma_s^2}{\sigma_s^2+\sigma_1^2}$, and error variance $E(s-ax_1)^2=\sigma_s^2-a\,E(sx_1)=\dfrac{\sigma_s^2\sigma_1^2}{\sigma_s^2+\sigma_1^2}$ (whose inverse is $1/\sigma_s^2+1/\sigma_1^2$).
@@ -900,15 +944,19 @@ $$
 Each independent source contributes additively to precision: the prior on $s$ (precision $1/\sigma_s^2$) and the two measurements ($1/\sigma_1^2$, $1/\sigma_2^2$). This is the static heart of the Kalman filter of Section 5.
 ```
 
-**12.** *(Forecast revisions are orthogonal.)* Let $\Omega_{t-2}\subseteq\Omega_{t-1}\subseteq\Omega_t$ be nested information sets and let $Y$ have finite second moment. Define the one-period forecast revision
+```{exercise}
+:label: ex-ch10-12
+
+*(Forecast revisions are orthogonal.)* Let $\Omega_{t-2}\subseteq\Omega_{t-1}\subseteq\Omega_t$ be nested information sets and let $Y$ have finite second moment. Define the one-period forecast revision
 
 $$
 r_t=P[Y\mid\Omega_t]-P[Y\mid\Omega_{t-1}].
 $$
 
-Using the law of iterated projections, show that $E\,r_t\,r_{t-1}=0$, and more generally that revisions made at different dates are mutually orthogonal. (Thus the sequence of forecasts $P[Y\mid\Omega_t]$ is a martingale with orthogonal increments — compare Section 7 and Exercise 2.)
+Using the law of iterated projections, show that $E\,r_t\,r_{t-1}=0$, and more generally that revisions made at different dates are mutually orthogonal. (Thus the sequence of forecasts $P[Y\mid\Omega_t]$ is a martingale with orthogonal increments — compare Section 7 and {numref}`ex-ch10-2`.)
+```
 
-```{admonition} Solution to Exercise 12
+```{solution} ex-ch10-12
 :class: dropdown
 
 First, each revision is orthogonal to the *earlier* information set. Project $r_t$ on $\Omega_{t-1}$ and use the law of iterated projections $P\big[P[Y\mid\Omega_t]\mid\Omega_{t-1}\big]=P[Y\mid\Omega_{t-1}]$ (valid because $\Omega_{t-1}\subseteq\Omega_t$):
@@ -922,7 +970,10 @@ So $r_t$ is orthogonal to every variable in $\Omega_{t-1}$. Now $r_{t-1}=P[Y\mid
 Consequently $P[Y\mid\Omega_t]=P[Y\mid\Omega_0]+\sum_{\tau\le t}r_\tau$ is a sum of orthogonal increments — the same (weak) martingale structure found for forward rates in Section 7. Uncorrelated revisions are a testable implication: news should move a forecast unpredictably.
 ```
 
-**13.** *(Steady state of the scalar Kalman filter.)* Take the filter {eq}`eq-10-21`, {eq}`eq-10-23` with $c=1$, so $K_t=\dfrac{\rho\Sigma_t}{\Sigma_t+\sigma_u^2}$ and $\Sigma_{t+1}=(\rho-K_t)^2\Sigma_t+\sigma_\varepsilon^2+K_t^2\sigma_u^2$.
+```{exercise}
+:label: ex-ch10-13
+
+*(Steady state of the scalar Kalman filter.)* Take the filter {eq}`eq-10-21`, {eq}`eq-10-23` with $c=1$, so $K_t=\dfrac{\rho\Sigma_t}{\Sigma_t+\sigma_u^2}$ and $\Sigma_{t+1}=(\rho-K_t)^2\Sigma_t+\sigma_\varepsilon^2+K_t^2\sigma_u^2$.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**A.** Show that the stationary error variance $\Sigma=\lim_t\Sigma_t$ solves
 
@@ -933,8 +984,9 @@ $$
 and give $\Sigma$ (the positive root) and the stationary gain $K=\rho\Sigma/(\Sigma+\sigma_u^2)$.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**B.** For Muth's case $\rho=1$, find $\Sigma$ and $K$, and show that {eq}`eq-10-25` reduces to the adaptive-expectations formula $\hat\theta_{t+1}=K\sum_{j=0}^\infty(1-K)^jz_{t-j}$. What is $K$ if in addition $\sigma_\varepsilon^2=\sigma_u^2$?
+```
 
-```{admonition} Solution to Exercise 13
+```{solution} ex-ch10-13
 :class: dropdown
 
 **A.** At a stationary point, using $K(\Sigma+\sigma_u^2)=\rho\Sigma$ simplifies the update:
@@ -985,4 +1037,4 @@ the golden ratio reappearing just as in the Fibonacci/adjustment problems of Cha
 [^fn-10-7]: This formula is an arithmetic approximation to Hicks's formula. Hicks's formula assumes discount bonds that have zero coupons. See Hicks (1939).
 [^fn-10-8]: Further, notice that we have no restrictions on the signs of $\phi_j$; they may be either positive or negative, depending on the various covariances among "surprises" that go into composing $\phi_j$.
 [^fn-10-9]: Samuelson proved that a property analogous to {eq}`eq-10-37` holds where linear projections are replaced by conditional mathematical expectations. A sequence that obeys that condition is called a martingale with respect to the conditioning information. For conditional expectations, there is a law of iterated expectations precisely paralleling the law of iterated projections. Given this law, Samuelson's theorem is proved in a similar fashion to the weak martingale theorem exhibited in the text.
-[^fn-10-10]: Exercises 6–10 were written by Charles Whiteman.
+[^fn-10-10]: {numref}`ex-ch10-6` through {numref}`ex-ch10-10` were written by Charles Whiteman.

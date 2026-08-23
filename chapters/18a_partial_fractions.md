@@ -189,8 +189,8 @@ the residue theorem is the guarantee that the pieces fit back together.
 
 ## Exercises
 
-```{admonition} Exercise 1: residues, inversion, and a repeated pole
-:class: tip
+```{exercise} Residues, inversion, and a repeated pole
+:label: ex-18a-1
 
 1. Let $d(L) = (1-0.6L)(1-0.2L)$. Use the cover-up rule {eq}`eq-pf-3` to find $A_1,A_2$ in
    $d(L)^{-1} = A_1/(1-0.6L) + A_2/(1-0.2L)$, and write the autoregressive weights $a_k$.
@@ -203,8 +203,8 @@ the residue theorem is the guarantee that the pieces fit back together.
    produces a geometric multiplied by a polynomial in $k$.
 ```
 
-```{admonition} Exercise 2: annihilation pole by pole
-:class: tip
+```{exercise} Annihilation pole by pole
+:label: ex-18a-2
 
 Let $x_t = \dfrac{1}{(1-\tfrac12 L)(1-\tfrac13 L)}\,\epsilon_t$ with $\epsilon_t$ fundamental
 white noise.

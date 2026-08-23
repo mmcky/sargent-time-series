@@ -581,7 +581,10 @@ Hansen, Epple, and Roberds 1985; Townsend 1983).
 
 ## Exercises
 
-**1.** Assume that
+```{exercise}
+:label: ex-ch14-1
+
+Assume that
 
 $$
 J_{t+1}=\alpha J_t+\eta_{t+1},\ \ |\alpha|<1/b, \qquad
@@ -596,8 +599,9 @@ k_{t+j+1}-\lambda_1 k_{t+j}=\gamma_0+\gamma_1 J_{t+1+j}+\gamma_2 u_{t+1+j},
 $$
 
 giving explicit formulas for $\gamma_0,\gamma_1,\gamma_2$.
+```
 
-```{admonition} Solution to Exercise 1
+```{solution} ex-ch14-1
 :class: dropdown
 
 For an AR(1) with drift, $E_s J_{s+i}=\alpha^i J_s+\bar\eta\frac{1-\alpha^i}{1-\alpha}$ and likewise for
@@ -623,7 +627,10 @@ Investment responds to the current factor price and demand shock with coefficien
 coefficients are not invariant to the $J,u$ processes, an instance of Lucas's critique.
 ```
 
-**2.** *(Certainty equivalence principle.)* Let $x$ be a random variable with density $g(x)$, and let
+```{exercise}
+:label: ex-ch14-2
+
+*(Certainty equivalence principle.)* Let $x$ be a random variable with density $g(x)$, and let
 $\alpha$ be a parameter set by a decision-maker. Let $f(x,\alpha)$ be concave and twice continuously
 differentiable. Consider *Problem 1*: choose $\alpha$ to maximize $E f(x,\alpha)=\int f(x,\alpha)g(x)\,dx$.
 
@@ -633,8 +640,9 @@ differentiable. Consider *Problem 1*: choose $\alpha$ to maximize $E f(x,\alpha)
 $(x,\alpha)$ is $1\times2$, and $A$ is a $2\times2$ negative definite matrix. Prove that in this case
 choosing $\alpha$ to solve Problem 1 gives the same $\alpha$ as *Problem 2*: choose $\alpha$ to
 maximize $f(Ex,\alpha)$.
+```
 
-```{admonition} Solution to Exercise 2
+```{solution} ex-ch14-2
 :class: dropdown
 
 **A.** Differentiating under the integral, $\frac{d}{d\alpha}\int f(x,\alpha)g(x)\,dx=\int
@@ -661,7 +669,10 @@ certainty-equivalence (separation) principle. It fails for non-quadratic $f$, wh
 nonlinear and $Ef_\alpha(x,\alpha)\neq f_\alpha(Ex,\alpha)$.
 ```
 
-**3.** *(Eckstein 1983.)* A large number $n$ of identical farms produce corn; each maximizes
+```{exercise}
+:label: ex-ch14-3
+
+*(Eckstein 1983.)* A large number $n$ of identical farms produce corn; each maximizes
 
 $$
 E_0\sum_{t=0}^{\infty} b^t\Big\{p_{t+1}y_{t+1}-c_0 a_t-\tfrac{c_1}{2}a_t^2-c_2 a_t a_{t-1}-w_t a_t\Big\}
@@ -679,8 +690,9 @@ $f=1$, $b=1$, $c_1=16$, $c_2=4$.
 
 &nbsp;&nbsp;**C.** Describe the effect on the equilibrium law of motion for $A_t$ of changing the
 fertilizer-cost process to $w_t=g_0\varepsilon_t+g_1\varepsilon_{t-1}+g_2\varepsilon_{t-2}$.
+```
 
-```{admonition} Solution to Exercise 3
+```{solution} ex-ch14-3
 :class: dropdown
 
 **A.** A rational expectations equilibrium is a stochastic process $\{a_t\}$ (equivalently $\{p_t\}$)
@@ -723,7 +735,10 @@ of motion for $A_t$ *inherits the new cost-process parameters* $g_0,g_1,g_2$ —
 not invariant to the $w$-process (Lucas's critique).
 ```
 
-**4.** A small country produces bananas competitively with free entry. The world price
+```{exercise}
+:label: ex-ch14-4
+
+A small country produces bananas competitively with free entry. The world price
 $p_t$ is exogenous with Wold representation $p_t=c(L)\varepsilon_t$ ($c(L)^{-1}$ one-sided,
 square-summable). Output $y_t=f(L)n_t$, $f(L)=\sum_{j\ge0}f_j L^j$, $n_t$ employment. Each firm takes
 $w_t$ parametrically, but the country wage obeys $w_t=\beta_0+\beta_1 N_t$ ($N_t$ total employment).
@@ -740,8 +755,9 @@ $w_t=\sum_{j=0}^{\infty}g_j p_{t-j}$, giving $g_j$ in terms of $\lambda,\rho_1,\
 
 &nbsp;&nbsp;**D.** How would this change if a banana cartel changed $c(L)$ to $c(L)=1+0.99L$? How does
 this illustrate Lucas's critique?
+```
 
-```{admonition} Solution to Exercise 4
+```{solution} ex-ch14-4
 :class: dropdown
 
 **A.** A worker hired at $t$ raises output at $t+j$ by $f_j$ (through $f(L)$), sold at $p_{t+j}$. The
@@ -774,7 +790,10 @@ distributed lag $\{g_j\}$. The wage–price relation (5) is not invariant to the
 the "structural" $g_j$ change with the exogenous regime — Lucas's critique.
 ```
 
-**5.** *(Stabilizing prices vs. quantities.)* An industry of $n$ identical firms has $y_t=fk_t$,
+```{exercise}
+:label: ex-ch14-5
+
+*(Stabilizing prices vs. quantities.)* An industry of $n$ identical firms has $y_t=fk_t$,
 $f>0$. The representative firm maximizes
 $E_0\sum_{t=0}^{\infty}\beta^t\{p_t y_t-(w_t+\tau_t)k_t-\tfrac{d}{2}(k_t-k_{t-1})^2\}$, $0<\beta<1$,
 with demand $p_t=A_0-A_1 Y_t+u_t$, $Y_t=fK_t$, $\tau_t$ a tax-subsidy on capital,
@@ -792,8 +811,9 @@ the stationary variance of $Y_t$; then the rule that minimizes the stationary va
 *different* rules for $\tau_t$?
 
 &nbsp;&nbsp;**D.** Is minimizing the stationary variance of price a good policy goal? Of quantity?
+```
 
-```{admonition} Solution to Exercise 5
+```{solution} ex-ch14-5
 :class: dropdown
 
 **A.** A rational expectations competitive equilibrium is a process $\{K_t\}$ (and price) such that
@@ -841,7 +861,10 @@ objective. (This is the discrete-time rational-expectations analogue of Weitzman
 quantities.")
 ```
 
-**6.** An industry of $n$ firms faces demand $p_t=A_0-A_1 Y_t+u_t$ ($u_t$ serially uncorrelated, mean
+```{exercise}
+:label: ex-ch14-6
+
+An industry of $n$ firms faces demand $p_t=A_0-A_1 Y_t+u_t$ ($u_t$ serially uncorrelated, mean
 zero) with representative-firm cost
 $c_t=c_0+c_1 y_t+\tfrac{c_2}{2}y_t^2+\tfrac{c_3}{2}(y_t-y_{t-1})^2+\tfrac{c_4}{2}(Y_t-Y_{t-1})^2+J_t y_t+\tau_t y_t$,
 where $Y_t=ny_t$, $J_t=\lambda J_{t-1}+\varepsilon_t$, and the tax rule is
@@ -855,8 +878,9 @@ externality. Firms maximize $E\sum_{t=0}^{\infty}\beta^t\{p_t y_t-c_t\}$.
 surplus, omitting the transfer $\tau_t y_t$), does the competitive equilibrium solve it for arbitrary
 $(\delta_0,\delta_1,\delta_2)$?
 &nbsp;&nbsp;**D.** Find $(\delta_0,\delta_1,\delta_2)$ that make it do so.
+```
 
-```{admonition} Solution to Exercise 6
+```{solution} ex-ch14-6
 :class: dropdown
 
 **A.** A process $\{y_t\}$ (and price) such that each firm — taking the price process $\{p_t\}$ and the
@@ -894,7 +918,10 @@ $\delta$'s the competitive Euler equation coincides with the planner's, so the c
 solves the planning problem.
 ```
 
-**7.** *(Duck decoys.)* A fixed number $n$ of identical firms produce duck decoys, $y_t=fk_t$ ($f>0$),
+```{exercise}
+:label: ex-ch14-7
+
+*(Duck decoys.)* A fixed number $n$ of identical firms produce duck decoys, $y_t=fk_t$ ($f>0$),
 aggregate $Y_t=fK_t$, $K_t=nk_t$. Demand $p_t=A_0-A_1 Y_t+u_t$ ($A_0,A_1>0$) with
 $u_t=\frac{1}{1-\rho L}\varepsilon_{ut}$, $|\rho|<1$. The rental on capital obeys the upward-sloping
 industry supply $w_t=B_0+B_1 K_t$ ($B_0,B_1>0$). Net cash flow
@@ -910,8 +937,9 @@ than under competition.
 &nbsp;&nbsp;**G.** Justice Department economists know $f,n,b,d$ but not $(B_0,B_1,A_0,A_1)$; they observe
 $\{(Y_s,K_s)\}$. Can they tell whether the industry is competitive or monopolistic?
 &nbsp;&nbsp;**H.** Same, but they also observe $\{(p_s,w_s)\}$. Can they now tell?
+```
 
-```{admonition} Solution to Exercise 7
+```{solution} ex-ch14-7
 :class: dropdown
 
 **A.** A process $\{K_t\}$ (and $\{p_t\}$) such that each firm, price-taking on $p_t$ and on the

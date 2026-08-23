@@ -403,7 +403,10 @@ distrusts the model.
 
 ## Exercises
 
-**1.** *(The information inequality and "no inconsistency.")* Let $F$ and $G$ be $(m\times m)$
+```{exercise} The information inequality and "no inconsistency"
+:label: ex-33a-1
+
+Let $F$ and $G$ be $(m\times m)$
 Hermitian positive-definite spectral density matrices.
 
 &nbsp;&nbsp;(a) Show that for each $\omega$,
@@ -420,8 +423,9 @@ criterion {eq}`eq-hs93-adj` even when the seasonal frequencies are deleted by $C
 &nbsp;&nbsp;(c) Explain why deleting frequencies nonetheless generically *raises* the asymptotic
 variance of the estimator, and identify the one circumstance (hint: purely seasonal, linearly
 deterministic measurement error) under which deletion carries no efficiency cost.
+```
 
-```{admonition} Solution to Exercise 1
+```{solution} ex-33a-1
 :class: dropdown
 
 **(a)** Because $G$ and $F$ are Hermitian positive definite, $G^{-1}F$ is similar to the Hermitian
@@ -466,7 +470,10 @@ the structural parameters, so the seasonal frequencies were uninformative to beg
 them removes contamination at no efficiency cost.
 ```
 
-**2.** *(Stacking and the Tiao–Grupe fold.)* Consider a scalar ($m=1$), period-$p=2$ process with
+```{exercise} Stacking and the Tiao–Grupe fold
+:label: ex-33a-2
+
+Consider a scalar ($m=1$), period-$p=2$ process with
 seasonal *variances* but no serial dependence: $\bar y_t = \mu_{s(t)}\, w_t$, where $w_t$ is unit-variance
 white noise and $\mu_{s(t)}$ alternates between $\mu_1$ and $\mu_2$.
 
@@ -485,8 +492,9 @@ periodicity in the variance is *invisible* to the unconditional autocovariances
 completely miss hidden periodicity — and why, conversely, matching only $f(\omega)$ in
 {eq}`eq-hs93-perperiod` throws away exactly the conditional information that identifies a periodic
 model.
+```
 
-```{admonition} Solution to Exercise 2
+```{solution} ex-33a-2
 :class: dropdown
 
 **(a)** Because $\bar y_t = \mu_{s(t)} w_t$ has no lags, stacking two consecutive dates gives

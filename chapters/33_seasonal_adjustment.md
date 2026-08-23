@@ -128,7 +128,7 @@ $$
 
 where $k(L)$ is given by $b^{nsa}(L)/a^{nsa}(L)$ or $b^{sa}(L)/a^{sa}(L)$, respectively. (We write $k$ rather than $h$ here to avoid collision with the seasonal adjustment filter $h(L)$ of {eq}`eq-174`.) Note the substantially different responses revealed in these figures.
 
-Some of these ideas are explored further in Exercises 22 and 23.
+Some of these ideas are explored further in {numref}`ex-22` and {numref}`ex-23`.
 
 ```{figure} ../figures/fig8_m2_spectra.png
 :name: fig-m2-spectra
