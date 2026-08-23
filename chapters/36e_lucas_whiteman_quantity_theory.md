@@ -85,7 +85,7 @@ whose transfer function is the familiar ratio of the cross spectrum to the spect
 
 Equation {eq}`eq-lw-proj` cannot be estimated — it has infinitely many parameters — so any practitioner
 fits some *restricted* lag distribution $\gamma'$. By **Sims's approximation-error formula**
-({ref}`Exercise 1 <ex-1>` of this chapter), least squares in population chooses $\gamma'$ to minimize
+({numref}`ex-1`), least squares in population chooses $\gamma'$ to minimize
 the spectral-density-weighted distance
 
 ```{math}

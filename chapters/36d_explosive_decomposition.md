@@ -3,7 +3,7 @@
 ```{note}
 This section is an addition to the book, with no source outside it. It applies the root-sorting
 device of {doc}`Chapter IX <ch09_difference_equations>` to the simplest unstable process. It
-connects to the martingale and bubble representations of {doc}`36_bubbles` and to Exercise 4 of
+connects to the martingale and bubble representations of {doc}`36_bubbles` and to {numref}`ex-4` of
 {doc}`37_exercises`.
 ```
 
@@ -80,7 +80,7 @@ amplitude* and a stationary part that looks only *forward*:
 ## Two connections
 
 **To solving unstable roots forward.** The stationary anticipative term is the forward solution of the
-unstable root, and it is exactly the object that {ref}`Exercise 4 <ex-4>` of this chapter asks the
+unstable root, and it is exactly the object that {numref}`ex-4` asks the
 reader to construct and then push one step further. There the deviation-from-trend
 $s_t = \tilde x_t$ is shown to admit a *fundamental*, one-sided Wold representation
 $s_t = (1-a^{-1}L)^{-1}u_t$ in a **new** white noise $u_t \ne \varepsilon_t$ with the *smaller* variance
@@ -90,7 +90,7 @@ variance by $a^{-2}$ — the scalar analogue of the innovation-relabeling that r
 {doc}`vector system is factored into stable and unstable roots <36a_interpreting_vars>`.
 
 **To representing a nonstationary process.** Decomposition {eq}`eq-expl-decomp` is the explosive-root
-cousin of the *unit-root* decompositions studied in {ref}`Exercise 25 <ex-25>` and its
+cousin of the *unit-root* decompositions studied in {numref}`ex-25` and its
 {doc}`solution <38_exercise_solutions>`. When $a=1$, {cite:t}`beveridge1981new` split a difference-
 stationary series into a random-walk **permanent** component built from *past* shocks plus a stationary
 transitory part; when $a>1$, the permanent piece becomes the explosive $a^{t}Z$ and — tellingly — its

@@ -35,7 +35,7 @@ Now suppose that an analyst has seasonally adjusted $x_t$ to obtain a process $x
 x_t^a=h(L)x_t
 ```
 
-where $h(L)$ is a long two-sided filter that attenuates (but does not completely eradicate) power at the seasonal frequencies. We indicated how to construct such a filter in Section 6 above. Typically, these seasonal adjustment filters are symmetric with $h_j=h_{-j}$. (See Exercise 2 and Section 6.)
+where $h(L)$ is a long two-sided filter that attenuates (but does not completely eradicate) power at the seasonal frequencies. We indicated how to construct such a filter in Section 6 above. Typically, these seasonal adjustment filters are symmetric with $h_j=h_{-j}$. (See {numref}`ex-2` and Section 6.)
 
 If the economic agent is choosing $y_t$ to obey {eq}`eq-173`, then $y_t$ is related to the seasonally adjusted series $x_t^a$ by
 
@@ -64,7 +64,7 @@ In view of {eq}`eq-176`, {eq}`eq-175` becomes
 y_t^a=\left[\frac{1-\lambda c(\lambda)c(L)^{-1}L^{-1}}{1-\lambda L^{-1}}\right]x_t^a.
 ```
 
-where $c(L)$ is the Wold representation for the *seasonally unadjusted* series $x_t$, given in {eq}`eq-171`. (In Sims (1974) and Exercise 10, the effects are studied of adjusting $y_t$ and $x_t$ by using *different* seasonal filters.)
+where $c(L)$ is the Wold representation for the *seasonally unadjusted* series $x_t$, given in {eq}`eq-171`. (In Sims (1974) and {numref}`ex-10`, the effects are studied of adjusting $y_t$ and $x_t$ by using *different* seasonal filters.)
 
 If agents are behaving according to {eq}`eq-173` or {eq}`eq-177`, the restrictions across the $y_t^a$ and $x_t^a$ processes cannot be computed from knowledge of the autoregression for $x_t^a$ alone, without knowledge of the seasonal adjustment filter $h(L)$. If one routinely applies the Hansen-Sargent formula {eq}`eq-90` based on using the moving average or autoregressive representation for the seasonally adjusted series, an error is committed, whose nature we now briefly explore. We continue to suppose that economic agents are actually choosing $y_t$ to satisfy {eq}`eq-170` and therefore {eq}`eq-173`. Suppose that the economist mistakenly uses the seasonally adjusted data to create the model
 
@@ -114,7 +114,7 @@ y_t^a=h(L)\left[\frac{1-\lambda d(\lambda)d(L)^{-1}L^{-1}}{1-\lambda L^{-1}}\rig
 
 whereas the actual value of $y_t^a$ is determined by the right side of {eq}`eq-175`.
 
-We illustrate these calculations as follows. For monthly U.S. money supply (M2) for the period 1959 to the present (Sargent's original used 1959:1–1986:2) we constructed an 18th order autoregression for both seasonally adjusted and seasonally unadjusted M2. The spectral densities of seasonally adjusted and unadjusted M2 are reported in Figure 8. Notice the dips in the spectral density of the adjusted series at the seasonal frequencies (see Exercise 2). The autoregressive coefficients are plotted for seasonally adjusted and unadjusted series in Figure 9. In Figure 10, we report the values of the two filters in $x$ associated with {eq}`eq-177` and {eq}`eq-181`; namely,
+We illustrate these calculations as follows. For monthly U.S. money supply (M2) for the period 1959 to the present (Sargent's original used 1959:1–1986:2) we constructed an 18th order autoregression for both seasonally adjusted and seasonally unadjusted M2. The spectral densities of seasonally adjusted and unadjusted M2 are reported in Figure 8. Notice the dips in the spectral density of the adjusted series at the seasonal frequencies (see {numref}`ex-2`). The autoregressive coefficients are plotted for seasonally adjusted and unadjusted series in Figure 9. In Figure 10, we report the values of the two filters in $x$ associated with {eq}`eq-177` and {eq}`eq-181`; namely,
 
 $$
 b^{nsa}(L)=\frac{1-\lambda c(\lambda)c(L)^{-1}L^{-1}}{1-\lambda L^{-1}}, \qquad b^{sa}(L)=\frac{1-\lambda d(\lambda)d(L)^{-1}L^{-1}}{1-\lambda L^{-1}}

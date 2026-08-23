@@ -228,7 +228,7 @@ connect it to recent work:
 - {doc}`Money demand in hyperinflations <chapters/36c_cagan_hyperinflation>` — a capstone application,
   following Sargent (1977), that reads Cagan's money-demand regression as a *misspecified distributed
   lag* under rational expectations. It shows that the notorious inconsistency of Cagan's estimator is an
-  instance of **Sims's frequency-domain approximation-error formula** ({ref}`Exercise 1 <ex-1>`, and
+  instance of **Sims's frequency-domain approximation-error formula** ({numref}`ex-1`, and
   {doc}`§33a <chapters/33a_seasonality_approximation>`), and it ties together the
   {doc}`rational-expectations Cagan model <chapters/22_rational_expectations>`,
   {doc}`Granger causality <chapters/27_granger_causality>` versus mere *leading*
@@ -238,7 +238,7 @@ connect it to recent work:
   that applies the chapter's "unstable roots forward" device to a scalar explosive AR(1), splitting it
   into an explosive trend with a random amplitude plus a *stationary anticipative* component. It is the
   explosive-root counterpart of the Beveridge–Nelson permanent/transitory decomposition and sets up
-  {ref}`Exercise 4 <ex-4>`.
+  {numref}`ex-4`.
 - {doc}`Lucas's two illustrations of the quantity theory and Whiteman's critique <chapters/36e_lucas_whiteman_quantity_theory>`
   — Lucas (1980) read the slope of a scatter of low-pass-filtered series as evidence for the quantity
   theory; Whiteman (1984) showed, via **Sims's approximation-error formula** once more, that this slope

@@ -173,7 +173,7 @@ reported highly serially correlated residuals and very low Durbin–Watson stati
 
 Equation {eq}`eq-cg-plim` is an instance of **Sims's frequency-domain approximation-error formula**.
 Recall {eq}`eq-hs93-sims` from {doc}`33a_seasonality_approximation`, derived in
-{doc}`Exercise 1 <37_exercises>`: if the true projection of $y_t$ on a covariance-stationary
+{numref}`ex-1`: if the true projection of $y_t$ on a covariance-stationary
 process $x_t$ has transfer function $b^0(L)$, and an econometrician fits, by least squares, a
 *constrained* distributed lag $b^1(L)$ drawn from a restricted class, then in population least squares
 chooses $b^1$ to minimize the **spectral-density-weighted mean-squared error**

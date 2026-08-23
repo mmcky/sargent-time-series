@@ -1,15 +1,11 @@
 # Solutions to Exercises
 
-Worked solutions to the exercises of the previous chapter. Each heading links
-back to the corresponding problem. Equation numbers in `{eq}` refer to the
+Worked solutions to the exercises of the previous chapter. Each solution's
+heading links back to the corresponding problem. Equation numbers in `{eq}` refer to the
 chapter text; e.g. {eq}`eq-45` is the cross-spectral projection formula
 $g_{yx}(z) = h(z)\,g_x(z)$.
 
----
-
-## Exercise 1
-
-[→ {ref}`Exercise 1 <ex-1>`]  *(Sims's approximation error formula.)*
+```{solution} ex-1
 
 Write the true (population) projection of $y_t$ on the whole $x$ process as
 
@@ -74,13 +70,10 @@ $$
 
 which is **Sims's formula**. The fitted $b^1$ approximates the true $b^0$ in a
 mean-square sense *weighted by the spectral density $g_x$*: the fit is most
-accurate at the frequencies where $x$ has most of its power. $\blacksquare$
+accurate at the frequencies where $x$ has most of its power.
+```
 
----
-
-## Exercise 2
-
-[→ {ref}`Exercise 2 <ex-2>`]  *("Optimal" seasonal adjustment via signal extraction.)*
+```{solution} ex-2
 
 Here $X_t = x_t + u_t$ with $x \perp u$ at all leads and lags, so the cross- and
 auto-covariance generating functions satisfy $g_{xX}(z) = g_x(z)$ and
@@ -130,13 +123,10 @@ and $g_{\hat{x}} \approx g_x$. If $g_x$ is itself relatively smooth across both
 bands, then $g_{\hat{x}} = g_x h$ inherits the shape of $h$: it nearly equals
 $g_x$ at the nonseasonal frequencies and dips sharply at the seasonal ones.
 This is precisely the pattern of spectral dips produced by seasonal adjustment
-seen in Figure 8. $\blacksquare$
+seen in Figure 8.
+```
 
----
-
-## Exercise 3
-
-[→ {ref}`Exercise 3 <ex-3>`]  *(The backward Wold representation.)*
+````{solution} ex-3
 
 ```{note}
 Because $u_t = x_t - P[x_t\mid x_{t+1},x_{t+2},\dots]$ is the *backward*
@@ -208,13 +198,10 @@ process (e.g. a sum of fixed-frequency sinusoids with random amplitudes) that
 can be predicted arbitrarily well from *either* its past or its future; it is
 the unique "remote" component common to both decompositions. Hence the
 deterministic part obtained looking backward coincides with the one obtained
-looking forward. (For a purely indeterministic $x$, both are zero.) $\blacksquare$
+looking forward. (For a purely indeterministic $x$, both are zero.)
+````
 
----
-
-## Exercise 4
-
-[→ {ref}`Exercise 4 <ex-4>`]  *(The explosive first-order Markov process.)* Write $\lambda \equiv A > 1$.
+```{solution} ex-4
 
 **A.** From $y_t = \lambda y_{t-1} + \epsilon_t$ and the initial condition $y_0$,
 iterating gives the causal solution
@@ -283,13 +270,10 @@ lies in the space spanned by current and past $s$'s and equals
 $s_t - P[s_t\mid s_{t-1},s_{t-2},\dots]$. Note $u_t \neq \epsilon_t$ and
 $\sigma_u^2 = \sigma_\epsilon^2/\lambda^2 \neq \sigma_\epsilon^2$: "solving the
 unstable root forward" trades the original innovation for the fundamental one and
-shrinks the innovation variance by $\lambda^{-2}$. $\blacksquare$
+shrinks the innovation variance by $\lambda^{-2}$.
+```
 
----
-
-## Exercise 5
-
-[→ {ref}`Exercise 5 <ex-5>`]  *(Companion form and prediction of an ARMA(1,1).)*
+```{solution} ex-5
 
 **A.** With state $x_t = (z_t,\ a_t)'$ and $\epsilon_t = (a_t,\ a_t)'$, the
 process $z_{t+1} = \lambda z_t - \beta a_t + a_{t+1}$ together with the identity
@@ -346,21 +330,9 @@ $$
 = \frac{\lambda^2(1-\beta L) - \lambda\beta(1-\lambda L)}{1-\beta L}\,z_t
 = \frac{\lambda(\lambda-\beta)}{1-\beta L}\,z_t . \qquad\blacksquare
 $$
-
----
-
-```{note}
-**Granger-causality criterion used in Exercises 6–10.** By Sims's theorem
-(chapter §27), "$P$ Granger-causes $Q$" if and only if the coefficient
-generating function of the projection of $P$ on the *entire* $Q$ process,
-$g_{PQ}(z)/g_Q(z)$, is **two-sided** (has nonzero coefficients on negative powers
-of $z$). If it is one-sided in nonnegative powers, $P$ fails to Granger-cause $Q$.
-Here $g_{PQ}(z)=\sum_k E[P_t Q_{t-k}]z^k$ and $g_{QP}(z)=g_{PQ}(z^{-1})$.
 ```
 
-## Exercise 6
-
-[→ {ref}`Exercise 6 <ex-6>`]
+```{solution} ex-6
 
 For each pair, form $b(z)=g_{yx}(z)/g_x(z)$ (projection of $y$ on the $x$ process;
 its two-sidedness tests "$y$ causes $x$") and $f(z)=g_{yx}(z^{-1})/g_y(z)$
@@ -412,11 +384,10 @@ $$
 both one-sided in nonnegative powers (the $z^{-1}$ factors cancel against $g_x$,
 $g_y$). Hence **neither variable Granger-causes the other**. (All three parts
 confirmed numerically by inverse-FFT of $b(z)$, $f(z)$ and inspection of the
-negative-lag coefficients.) $\blacksquare$
+negative-lag coefficients.)
+```
 
-## Exercise 7
-
-[→ {ref}`Exercise 7 <ex-7>`]
+```{solution} ex-7
 
 Write the consumption multiplier $A(L)\equiv(1-b(L))^{-1}$, one-sided in
 nonnegative powers by hypothesis. Substituting $c_t=b(L)Y_t+\epsilon_t$ into
@@ -464,11 +435,10 @@ $Y_t=A(L)(\epsilon_t+I_t)$ contains $\epsilon_t$, so
 $E[\epsilon_t Y_t]=\sigma_\epsilon^2\neq 0$. The contemporaneous regressor is
 correlated with the disturbance, so $c_t=b(L)Y_t+\epsilon_t$ is a **structural
 (behavioral) equation**, not a least-squares projection; OLS on it would be
-inconsistent (simultaneity bias). $\blacksquare$
+inconsistent (simultaneity bias).
+```
 
-## Exercise 8
-
-[→ {ref}`Exercise 8 <ex-8>`]
+```{solution} ex-8
 
 The representation $y_t=a(L)\epsilon_t+ka(L)u_t$, $x_t=c(L)\epsilon_t$ has the
 generating functions ($\epsilon\perp u$, variances $\sigma_\epsilon^2,\sigma_u^2$):
@@ -525,11 +495,9 @@ This second Wold representation is lower-triangular with $y$ on top ($y$ loads
 only on $\eta_1$), confirming $x\not\Rightarrow y$. Together with the original
 representation (lower-triangular with $x$ on top), it shows the process admits
 *both* triangular factorizations — neither variable Granger-causes the other.
-$\blacksquare$
+```
 
-## Exercise 9
-
-[→ {ref}`Exercise 9 <ex-9>`]
+```{solution} ex-9
 
 Since $p_t=\sum_i w_i p_{t-i}+\epsilon_t$ with $P[\epsilon_t\mid\Omega_{t-1}]=0$,
 the price *surprise* is the innovation, $p_t-P[p_t\mid\Omega_{t-1}]=\epsilon_t$,
@@ -573,11 +541,10 @@ $$
 The coefficients on past prices are nonzero whenever $\rho\gamma\neq0$, so **past
 $p$ helps predict $y$ given past $y$: $p$ Granger-causes $y$**. Serially
 correlated supply shocks destroy the neutrality of part A, because past prices now
-reveal the persistent component $u_{t-1}$ of the current shock. $\blacksquare$
+reveal the persistent component $u_{t-1}$ of the current shock.
+```
 
-## Exercise 10
-
-[→ {ref}`Exercise 10 <ex-10>`]
+```{solution} ex-10
 
 Because $y$ fails to Granger-cause $x$, by Sims's theorem the projection of $y$ on
 the whole $x$ process is one-sided: $b(z)=g_{yx}(z)/g_x(z)$ has nonnegative powers
@@ -606,13 +573,10 @@ $x^a$**. Only when the *same* filter is used on both series ($f=g$, so
 $f/g\equiv1$ and $b^a=b$) is the one-sidedness — and the absence of
 Granger-causality — preserved. This is the chapter's warning (§30) that using
 *different* seasonal-adjustment filters on the two series manufactures spurious
-Granger-causality. $\blacksquare$
+Granger-causality.
+```
 
----
-
-## Exercise 11
-
-[→ {ref}`Exercise 11 <ex-11>`]
+````{solution} ex-11
 
 ```{note}
 This problem shows that a long distributed lag of prices on money is *fully
@@ -695,13 +659,10 @@ $$
 
 and even here $h_0=1/(1-\alpha)\neq1$. The observed long lag is an artefact of
 the money process, not evidence of price stickiness; the macroeconomist's
-inference is unwarranted. $\blacksquare$
+inference is unwarranted.
+````
 
----
-
-## Exercise 12
-
-[→ {ref}`Exercise 12 <ex-12>`]
+```{solution} ex-12
 
 **A. The forward solution.** Project the Cagan schedule, written at date
 $t+j$ ($j\ge1$), onto information available at $t$. Using
@@ -811,13 +772,10 @@ $$
 $$
 
 a simultaneity (errors-in-the-equation) bias driven by the covariance
-$\sigma_{12}$ between the inflation and money-growth innovations. $\blacksquare$
+$\sigma_{12}$ between the inflation and money-growth innovations.
+```
 
----
-
-## Exercise 13
-
-[→ {ref}`Exercise 13 <ex-13>`]
+````{solution} ex-13
 
 ```{note}
 A cost-of-adjustment investment problem with a *general* gestation/depreciation
@@ -937,13 +895,10 @@ noise). The Wiener factorization yields the same stable root $\zeta$ and hence
 the same exponentially weighted distributed lag: the optimal-investment problem
 is the *dual* of Muth's optimal-prediction (signal-extraction) problem, with the
 adjustment-cost ratio $B_1/\rho A_2$ playing the role of the noise-to-signal
-ratio $\sigma_u^2/\sigma_v^2$. $\blacksquare$
+ratio $\sigma_u^2/\sigma_v^2$.
+````
 
----
-
-## Exercise 14
-
-[→ {ref}`Exercise 14 <ex-14>`]
+````{solution} ex-14
 
 ```{note}
 Coherence is the frequency-by-frequency $R^2$ of the two-sided projection. The
@@ -998,13 +953,10 @@ $$
 
 a $g_x$-weighted average of coherence. In both cases the overall $R^2$ is a
 spectrum-weighted average of the frequency-wise coherence, weighted by the power
-of the variable being explained. $\blacksquare$
+of the variable being explained.
+````
 
----
-
-## Exercise 15
-
-[→ {ref}`Exercise 15 <ex-15>`]
+````{solution} ex-15
 
 ```{note}
 To avoid the notation clash in the printed formula (the same symbols are used for
@@ -1056,13 +1008,10 @@ the MA($\infty$) expansion of $B(L)/A(L)$: for an ARMA(2,1)
 ($p=\{0.5,0.3\},q=\{0.2\}$) the formula matches $c_y(\tau)$ to machine precision
 for all $\tau\ge0$. (When $m=n$ the origin factor reappears at $\tau=0$, so the
 $\tau=0$ term then needs the extra residue at $z=0$; for $m<n$ the formula holds
-for every $\tau$.) $\blacksquare$
+for every $\tau$.)
+````
 
----
-
-## Exercise 16
-
-[→ {ref}`Exercise 16 <ex-16>`]
+```{solution} ex-16
 
 The coefficient $b_j$ is, by the inverse-$z$-transform formula {eq}`eq-25`, the
 residue at the origin of $b(z)\,z^{-j-1}$ — equivalently the coefficient of $z^j$
@@ -1095,12 +1044,9 @@ $$
 b_j=\begin{cases}0,&j<0,\\[2pt]1,&j=0,\\[2pt]
 \lambda^j+\mu\lambda^{j-1},&j\ge1.\end{cases}\qquad\blacksquare
 $$
+```
 
----
-
-## Exercise 17
-
-[→ {ref}`Exercise 17 <ex-17>`]
+```{solution} ex-17
 
 The second-order Solow–Pascal generating function $w(z)=(1-Az)^{-2}$, $|A|<1$,
 has a single pole of order two at $z=1/A$ (outside $\Gamma$), so its coefficients
@@ -1124,13 +1070,10 @@ This is exactly the *second-order Pascal (Solow) lag distribution*: weights
 proportional to $(j+1)A^j$, which rise then decline — the characteristic
 "humped" shape. Comparing with equation {eq}`eq-9-31` of {doc}`Chapter IX <ch09_difference_equations>`, the lag weights
 coincide up to the normalizing constant $w(1)^{-1}=(1-A)^2$ that makes the
-weights sum to one: the normalized Solow lag is $(1-A)^2(j+1)A^j$. $\blacksquare$
+weights sum to one: the normalized Solow lag is $(1-A)^2(j+1)A^j$.
+```
 
----
-
-## Exercise 18
-
-[→ {ref}`Exercise 18 <ex-18>`]
+````{solution} ex-18
 
 ```{note}
 The covariogram $c(0)=1.25,\;c(\pm1)=-0.5,\;c(|\tau|\ge2)=0$ truncates at lag
@@ -1186,14 +1129,9 @@ for n in range(1, 6):
     print(n, np.linalg.solve(G, g).round(5))
 # limit (Wold/AR):  A_j = -(1/2)**j
 ```
+````
 
-$\blacksquare$
-
----
-
-## Exercise 19
-
-[→ {ref}`Exercise 19 <ex-19>`]
+```{solution} ex-19
 
 By the Wiener–Kolmogorov one-step prediction formula (the $k=1$ case of
 {eq}`eq-61`–{eq}`eq-62`), with $x_t=c(L)\epsilon_t$ the Wold representation:
@@ -1225,12 +1163,9 @@ $$
 
 That is, the only Wold representation consistent with a geometrically decaying
 one-step forecast is the AR(1).
+```
 
----
-
-## Exercise 20
-
-[→ {ref}`Exercise 20 <ex-20>`]
+```{solution} ex-20
 
 Project $x_{t+1}$ and $x_{t+2}$ on $\{x_t,x_{t-1},\dots\}$ using the Wold
 representation $x_t=c(L)\epsilon_t$ and $P_t\epsilon_{t+i}=0$ for $i\ge1$:
@@ -1266,12 +1201,9 @@ $$
 $P[x_{t+k}\mid x_t,\dots]=\rho^k\,P[x_{t+1}\mid x_t,\dots]$ for *every* $k\ge1$
 adds no restriction beyond the $k=2$ case — the recursion $c_{j+1}=\rho c_j$ for
 $j\ge1$ is already implied — so $c(L)$ is the *same* ARMA(1,1) above.)
+```
 
----
-
-## Exercise 21
-
-[→ {ref}`Exercise 21 <ex-21>`]
+````{solution} ex-21
 
 ```{note}
 As written, setting $k=1$ in $P[x_{t+k}\mid\cdot]=\rho^k P[x_{t+1}\mid\cdot]$ forces
@@ -1301,13 +1233,10 @@ $$
 
 identical to Exercise 20: the whole family of conditions collapses to the same
 ARMA(1,1). Imposing it for all $k\ge1$ therefore adds nothing beyond the
-two-step ($k=2$) restriction. $\blacksquare$
+two-step ($k=2$) restriction.
+````
 
----
-
-## Exercise 22
-
-[→ {ref}`Exercise 22 <ex-22>`]
+````{solution} ex-22
 
 ```{note}
 A quarterly labor-demand problem in which the real wage has a *seasonal* AR,
@@ -1427,13 +1356,10 @@ the data, he finds them violated and **rejects "rational expectations,"** even
 though the agents are perfectly rational — they optimize against the unadjusted,
 seasonal wage. The rejection is an artifact of seasonally adjusting the data:
 the adjustment filter $(1-\delta L^4)$ scrambles the restrictions that hold in
-the unadjusted series. $\blacksquare$
+the unadjusted series.
+````
 
----
-
-## Exercise 23
-
-[→ {ref}`Exercise 23 <ex-23>`]
+````{solution} ex-23
 
 ```{note}
 A geometric-distributed-lead decision rule observed with a noisy regressor
@@ -1575,13 +1501,10 @@ $X$; (2) with $g_u$ known, recover $g_x=g_X-g_u$ and hence $\theta(L)$ from part
 B; (3) form $h(L;\alpha,\lambda)$ from part C; (4) estimate $(\alpha,\lambda)$ by
 GMM from the sample orthogonality conditions $E\,s_tX_{t-j}=0\ (j\ge0)$, applying
 the Hayashi–Sims *forward* filter to the serially correlated $s_t$ so that the
-instruments $X_{t-j}$ remain valid. $\blacksquare$
+instruments $X_{t-j}$ remain valid.
+````
 
----
-
-## Exercise 24
-
-[→ {ref}`Exercise 24 <ex-24>`]
+```{solution} ex-24
 
 Project the geometric sum of future $x$ on the $x$-past. With
 $x_t=c(L)\epsilon_t$ and $P_tx_{t+k}=\sum_{m\ge0}c_{m+k}\epsilon_{t-m}$,
@@ -1622,13 +1545,10 @@ $$
 (I checked the closed form on an AR(1), $c(L)=1/(1-\rho L)$: it collapses to
 $h(L)=\rho/(1-\rho\lambda)$, matching the direct sum
 $\sum_j\lambda^j\rho^{\,j+1}x_t$.) This is the rational form behind formula
-{eq}`eq-88`; Exercise 25 is its $\lambda\to1$ limit. $\blacksquare$
+{eq}`eq-88`; Exercise 25 is its $\lambda\to1$ limit.
+```
 
----
-
-## Exercise 25
-
-[→ {ref}`Exercise 25 <ex-25>`]
+````{solution} ex-25
 
 ```{note}
 The Beveridge–Nelson permanent/cyclical decomposition is the $\lambda\to1$ limit
@@ -1701,4 +1621,5 @@ series turns a one-sided cross-projection into a two-sided one. Therefore
 **Granger non-causality is not preserved**: even if $z_2$ fails to Granger-cause
 $z_1$, the filtered $s_2$ can spuriously Granger-cause $s_1$. The Beveridge–Nelson
 decomposition is a univariate construction and carries no guarantee about
-multivariate causal orderings. $\blacksquare$
+multivariate causal orderings.
+````

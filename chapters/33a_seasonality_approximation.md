@@ -152,7 +152,7 @@ $b^1 = b^0$. In population, least squares picks $b^1$ to minimize
 where $g_x$ is the spectral density of $x$. The spectral density of the regressor weights the
 approximation error. A constrained $b^1$ tracks $b^0$ closely at frequencies where $x$ has most of
 its power and departs from $b^0$ where $x$ has little.
-{doc}`Exercise 1 of Section 37 <37_exercises>` asks for a derivation.
+{numref}`ex-1` asks for a derivation.
 
 Three sections of this book turn on {eq}`eq-hs93-sims`. The present section extends it to the
 multivariate, mean-augmented case and uses it to adjudicate Sims's claim about seasonal adjustment.
